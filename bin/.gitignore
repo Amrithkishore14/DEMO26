@@ -1,0 +1,29 @@
+# Maven build output
+target/
+*.class
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.eclipse/
+.settings/
+.classpath
+.project
+
+# Environment and secrets — NEVER commit
+.env
+src/main/resources/application.properties
+~/.m2/settings.xml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# WAR artifact
+*.war
+

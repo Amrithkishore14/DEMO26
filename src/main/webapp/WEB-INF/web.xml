@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>NTU Meet-Up Event Booking System</display-name>
+
+    <!--
+        Jersey servlet registration.
+        Jakarta.ws.rs.Application subclass (JerseyApplication) is discovered
+        via the servlet-class / init-param mechanism rather than auto-scan
+        to give explicit control over which components are loaded.
+    -->
+    <servlet>
+        <servlet-name>JerseyServlet</servlet-name>
+        <servlet-class>org.glassfish.jersey.servlet.ServletContainer</servlet-class>
+        <init-param>
+            <param-name>jakarta.ws.rs.Application</param-name>
+            <param-value>com.ntu.meetup.util.JerseyApplication</param-value>
+        </init-param>
+        <!-- Load eagerly at startup so Jersey wiring errors surface before the first request -->
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>JerseyServlet</servlet-name>
+        <!-- All /api/* paths are handled by Jersey; JSPs are served directly by Tomcat -->
+        <url-pattern>/api/*</url-pattern>
+    </servlet-mapping>
+
+    <!--
+        AppLifecycleListener is declared via @WebListener annotation,
+        so no explicit listener entry is required here. Tomcat discovers it
+        via the annotation scanner. This comment is here for clarity.
+    -->
+
+    <!-- Default session timeout: 30 minutes -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+
+    <!-- Default welcome page — landing index.jsp -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>

@@ -1,0 +1,951 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1772923867876,333,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-1,text,true,,5570,152,3,9,http://localhost:8080/api/events,329,0,13
+1772923867979,276,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-2,text,true,,5570,152,3,10,http://localhost:8080/api/events,276,0,1
+1772923867876,402,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-1,text,true,,5570,152,3,11,http://localhost:8080/api/events,402,0,13
+1772923867876,404,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-1,text,true,,5570,152,1,11,http://localhost:8080/api/events,404,0,13
+1772923868130,217,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-3,text,true,,5570,152,4,13,http://localhost:8080/api/events,217,0,0
+1772923868178,209,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-3,text,true,,677,170,4,13,http://localhost:8080/api/events/search?type=SPORT,209,0,1
+1772923868008,380,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-2,text,true,,677,170,4,13,http://localhost:8080/api/events/search?type=SPORT,380,0,1
+1772923867876,543,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-1,text,true,,5379,170,4,14,http://localhost:8080/api/events/search?type=SPORT,543,0,13
+1772923868282,189,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-1,text,true,,5570,152,2,15,http://localhost:8080/api/events,189,0,0
+1772923868212,274,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-1,text,true,,5570,152,5,15,http://localhost:8080/api/events,274,0,0
+1772923868216,283,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-3,text,true,,5570,152,4,15,http://localhost:8080/api/events,283,0,1
+1772923868256,261,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-2,text,true,,5570,152,5,16,http://localhost:8080/api/events,261,0,0
+1772923868314,231,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-2,text,true,,2492,152,2,16,http://localhost:8080/api/events,231,0,0
+1772923868275,271,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-4,text,true,,5570,152,5,16,http://localhost:8080/api/events,271,0,1
+1772923868280,268,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-1,text,true,,5570,152,4,16,http://localhost:8080/api/events,268,0,0
+1772923868348,200,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-3,text,true,,5570,152,5,16,http://localhost:8080/api/events,200,0,0
+1772923868345,208,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-4,text,true,,677,170,5,16,http://localhost:8080/api/events/search?type=SPORT,208,0,1
+1772923868421,167,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-1,text,true,,677,170,5,17,http://localhost:8080/api/events/search?type=SPORT,167,0,0
+1772923868388,218,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-2,text,true,,677,170,5,17,http://localhost:8080/api/events/search?type=SPORT,218,0,0
+1772923868387,221,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-3,text,true,,677,170,5,17,http://localhost:8080/api/events/search?type=SPORT,221,0,0
+1772923868425,231,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-5,text,true,,2492,152,6,18,http://localhost:8080/api/events,231,0,1
+1772923868415,257,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-4,text,true,,5570,152,5,18,http://localhost:8080/api/events,257,0,1
+1772923868518,254,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-2,text,true,,2492,152,7,20,http://localhost:8080/api/events,252,0,0
+1772923868549,249,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-3,text,true,,2492,152,7,20,http://localhost:8080/api/events,249,0,0
+1772923868512,291,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-5,text,true,,677,170,6,20,http://localhost:8080/api/events/search?type=SPORT,291,0,1
+1772923868487,324,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-1,text,true,,5570,152,7,20,http://localhost:8080/api/events,324,0,0
+1772923868546,310,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-2,text,true,,5570,152,3,23,http://localhost:8080/api/events,310,0,0
+1772923868549,317,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-1,text,true,,2492,152,6,23,http://localhost:8080/api/events,317,0,0
+1772923868589,281,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-1,text,true,,677,170,7,23,http://localhost:8080/api/events/search?type=SPORT,281,0,0
+1772923868499,432,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-3,text,true,,5570,152,6,24,http://localhost:8080/api/events,432,0,0
+1772923868472,461,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-1,text,true,,5570,152,3,24,http://localhost:8080/api/events,461,0,0
+1772923868016,917,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-2,text,true,,5570,152,6,24,http://localhost:8080/api/events,917,0,1
+1772923868554,387,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-4,text,true,,5379,170,7,24,http://localhost:8080/api/events/search?type=SPORT,386,0,0
+1772923868576,370,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-6,text,true,,5570,152,8,24,http://localhost:8080/api/events,370,0,0
+1772923868609,344,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-3,text,true,,5379,170,7,24,http://localhost:8080/api/events/search?type=SPORT,344,0,0
+1772923868616,371,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-5,text,true,,5570,152,6,24,http://localhost:8080/api/events,371,0,0
+1772923868606,409,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-2,text,true,,5379,170,8,26,http://localhost:8080/api/events/search?type=SPORT,409,0,0
+1772923868773,329,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-2,text,true,,2492,152,9,27,http://localhost:8080/api/events,329,0,0
+1772923868934,208,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-1,text,true,,5570,152,3,27,http://localhost:8080/api/events,208,0,0
+1772923868725,441,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-7,text,true,,5570,152,9,27,http://localhost:8080/api/events,441,0,1
+1772923868673,494,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-4,text,true,,5570,152,7,27,http://localhost:8080/api/events,494,0,0
+1772923868679,503,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-6,text,true,,5379,170,9,29,http://localhost:8080/api/events/search?type=SPORT,503,0,1
+1772923868812,380,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-1,text,true,,5570,152,10,29,http://localhost:8080/api/events,380,0,0
+1772923868947,257,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-6,text,true,,2492,152,10,29,http://localhost:8080/api/events,257,0,0
+1772923868857,357,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-2,text,true,,5570,152,3,30,http://localhost:8080/api/events,357,0,0
+1772923868657,561,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-5,text,true,,5570,152,10,30,http://localhost:8080/api/events,561,0,0
+1772923868988,235,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-5,text,true,,2492,152,8,30,http://localhost:8080/api/events,235,0,0
+1772923868804,419,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-5,text,true,,5379,170,9,30,http://localhost:8080/api/events/search?type=SPORT,419,0,0
+1772923868941,287,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-4,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,286,0,0
+1772923868935,294,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-2,text,true,,2492,152,8,30,http://localhost:8080/api/events,294,0,0
+1772923868814,420,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-3,text,true,,5570,152,3,30,http://localhost:8080/api/events,420,0,1
+1772923868866,372,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-1,text,true,,5570,152,8,30,http://localhost:8080/api/events,372,0,0
+1772923868818,428,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-6,text,true,,5570,152,8,30,http://localhost:8080/api/events,428,0,0
+1772923868844,408,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-7,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,408,0,1
+1772923868932,323,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-3,text,true,,2492,152,8,30,http://localhost:8080/api/events,323,0,0
+1772923868871,390,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-1,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,390,0,0
+1772923869015,251,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-2,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,251,0,0
+1772923869015,268,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-7,text,true,,2492,152,8,30,http://localhost:8080/api/events,268,0,1
+1772923869013,270,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-8,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,270,0,0
+1772923869026,280,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-9,text,true,,2492,152,10,30,http://localhost:8080/api/events,280,0,1
+1772923868953,375,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-3,text,true,,5379,170,9,32,http://localhost:8080/api/events/search?type=SPORT,375,0,0
+1772923869103,229,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-2,text,true,,2492,152,11,32,http://localhost:8080/api/events,229,0,0
+1772923869166,218,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-7,text,true,,2492,152,10,32,http://localhost:8080/api/events,218,0,0
+1772923868546,862,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-4,text,true,,5570,152,10,32,http://localhost:8080/api/events,862,0,0
+1772923869179,247,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-9,text,true,,677,170,10,33,http://localhost:8080/api/events/search?type=SPORT,247,0,0
+1772923869142,287,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-1,text,true,,5570,152,4,33,http://localhost:8080/api/events,287,0,0
+1772923869205,224,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-6,text,true,,2492,152,10,33,http://localhost:8080/api/events,224,0,0
+1772923869215,224,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-2,text,true,,2492,152,3,32,http://localhost:8080/api/events,224,0,0
+1772923869215,227,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-8,text,true,,2492,152,9,32,http://localhost:8080/api/events,227,0,0
+1772923869182,264,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-6,text,true,,5379,170,10,32,http://localhost:8080/api/events/search?type=SPORT,264,0,0
+1772923869179,267,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-10,text,true,,5570,152,10,32,http://localhost:8080/api/events,267,0,0
+1772923869192,261,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-1,text,true,,5570,152,10,32,http://localhost:8080/api/events,261,0,0
+1772923869223,232,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-5,text,true,,2492,152,9,31,http://localhost:8080/api/events,232,0,0
+1772923869167,291,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-4,text,true,,5570,152,9,31,http://localhost:8080/api/events,291,0,0
+1772923869256,221,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-3,text,true,,2492,152,9,32,http://localhost:8080/api/events,221,0,0
+1772923869228,250,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-4,text,true,,677,170,10,32,http://localhost:8080/api/events/search?type=SPORT,250,0,0
+1772923869218,267,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-5,text,true,,5570,152,10,32,http://localhost:8080/api/events,267,0,0
+1772923869224,266,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-5,text,true,,677,170,10,32,http://localhost:8080/api/events/search?type=SPORT,266,0,0
+1772923869284,213,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-8,text,true,,677,170,10,32,http://localhost:8080/api/events/search?type=SPORT,213,0,0
+1772923869329,174,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-3,text,true,,677,170,10,32,http://localhost:8080/api/events/search?type=SPORT,174,0,0
+1772923868878,631,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-8,text,true,,2492,152,10,31,http://localhost:8080/api/events,631,0,1
+1772923869253,256,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-7,text,true,,677,170,9,31,http://localhost:8080/api/events/search?type=SPORT,256,0,0
+1772923869238,274,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-1,text,true,,2492,152,9,32,http://localhost:8080/api/events,274,0,0
+1772923869247,266,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-6,text,true,,2492,152,8,31,http://localhost:8080/api/events,266,0,0
+1772923869306,208,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-9,text,true,,2492,152,10,31,http://localhost:8080/api/events,208,0,0
+1772923869312,203,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-4,text,true,,2492,152,3,31,http://localhost:8080/api/events,203,0,1
+1772923869324,192,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-11,text,true,,2492,152,10,31,http://localhost:8080/api/events,192,0,1
+1772923869267,250,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-2,text,true,,677,170,10,31,http://localhost:8080/api/events/search?type=SPORT,250,0,0
+1772923868799,723,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-3,text,true,,5570,152,10,30,http://localhost:8080/api/events,722,0,0
+1772923869345,181,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-10,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,181,0,0
+1772923869230,296,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-2,text,true,,5570,152,8,30,http://localhost:8080/api/events,296,0,0
+1772923869284,246,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-7,text,true,,2492,152,8,30,http://localhost:8080/api/events,246,0,0
+1772923869384,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-7,text,true,,2492,152,10,30,http://localhost:8080/api/events,157,0,0
+1772923869446,176,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-10,text,true,,2492,152,10,31,http://localhost:8080/api/events,176,0,0
+1772923869427,200,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-9,text,true,,5379,170,9,32,http://localhost:8080/api/events/search?type=SPORT,200,0,0
+1772923869458,171,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-4,text,true,,2492,152,9,32,http://localhost:8080/api/events,171,0,0
+1772923869485,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-5,text,true,,2492,152,11,32,http://localhost:8080/api/events,158,0,0
+1772923869442,214,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-8,text,true,,2492,152,9,32,http://localhost:8080/api/events,214,0,0
+1772923869455,203,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-5,text,true,,2492,152,9,32,http://localhost:8080/api/events,203,0,0
+1772923869414,245,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-9,text,true,,5570,152,9,32,http://localhost:8080/api/events,245,0,1
+1772923869440,222,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-2,text,true,,2492,152,3,32,http://localhost:8080/api/events,222,0,0
+1772923869476,189,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-12,text,true,,5570,152,11,31,http://localhost:8080/api/events,189,0,1
+1772923869511,158,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-11,text,true,,677,170,9,31,http://localhost:8080/api/events/search?type=SPORT,158,0,1
+1772923869409,263,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-4,text,true,,5570,152,11,31,http://localhost:8080/api/events,263,0,0
+1772923869446,237,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-6,text,true,,677,170,10,32,http://localhost:8080/api/events/search?type=SPORT,237,0,0
+1772923869429,256,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-6,text,true,,5570,152,11,32,http://localhost:8080/api/events,255,0,0
+1772923869477,211,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-3,text,true,,5570,152,9,32,http://localhost:8080/api/events,211,0,0
+1772923869514,177,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-9,text,true,,2492,152,11,31,http://localhost:8080/api/events,177,0,0
+1772923869526,172,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-10,text,true,,677,170,10,31,http://localhost:8080/api/events/search?type=SPORT,172,0,0
+1772923869478,220,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-4,text,true,,677,170,10,31,http://localhost:8080/api/events/search?type=SPORT,220,0,0
+1772923869498,200,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-8,text,true,,677,170,10,31,http://localhost:8080/api/events/search?type=SPORT,200,0,0
+1772923869510,188,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-7,text,true,,5379,170,10,31,http://localhost:8080/api/events/search?type=SPORT,188,0,0
+1772923869490,217,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-5,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,217,0,0
+1772923869514,220,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-6,text,true,,2492,152,8,30,http://localhost:8080/api/events,220,0,0
+1772923869516,227,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-4,text,true,,2492,152,2,30,http://localhost:8080/api/events,227,0,0
+1772923869516,227,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-11,text,true,,2492,152,11,30,http://localhost:8080/api/events,227,0,0
+1772923869522,239,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-3,text,true,,2492,152,11,30,http://localhost:8080/api/events,239,0,0
+1772923869542,221,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-7,text,true,,2492,152,10,29,http://localhost:8080/api/events,221,0,0
+1772923869509,265,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-8,text,true,,5570,152,11,30,http://localhost:8080/api/events,264,0,0
+1772923869530,252,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-7,text,true,,2492,152,8,30,http://localhost:8080/api/events,252,0,0
+1772923869628,161,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-9,text,true,,677,170,9,30,http://localhost:8080/api/events/search?type=SPORT,161,0,0
+1772923869623,181,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-10,text,true,,5570,152,11,30,http://localhost:8080/api/events,181,0,0
+1772923869526,296,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-2,text,true,,5570,152,9,32,http://localhost:8080/api/events,296,0,0
+1772923869629,213,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-4,text,true,,2492,152,9,32,http://localhost:8080/api/events,213,0,0
+1772923869656,201,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-8,text,true,,5570,152,8,32,http://localhost:8080/api/events,201,0,0
+1772923869644,217,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-5,text,true,,2492,152,11,32,http://localhost:8080/api/events,217,0,0
+1772923869699,163,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-7,text,true,,677,170,10,31,http://localhost:8080/api/events/search?type=SPORT,163,0,0
+1772923869658,211,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-5,text,true,,5570,152,8,31,http://localhost:8080/api/events,211,0,0
+1772923869708,162,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-5,text,true,,677,170,10,30,http://localhost:8080/api/events/search?type=SPORT,162,0,0
+1772923869670,202,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-11,text,true,,5379,170,9,29,http://localhost:8080/api/events/search?type=SPORT,202,0,0
+1772923869685,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-6,text,true,,2492,152,10,29,http://localhost:8080/api/events,195,0,0
+1772923869659,221,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-9,text,true,,2492,152,7,29,http://localhost:8080/api/events,221,0,0
+1772923869619,263,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-10,text,true,,5570,152,7,28,http://localhost:8080/api/events,263,0,0
+1772923869624,258,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-13,text,true,,5570,152,9,28,http://localhost:8080/api/events,258,0,0
+1772923869666,220,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-12,text,true,,2492,152,9,28,http://localhost:8080/api/events,220,0,0
+1772923869672,219,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-4,text,true,,2492,152,9,28,http://localhost:8080/api/events,219,0,0
+1772923869679,229,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-12,text,true,,677,170,9,28,http://localhost:8080/api/events/search?type=SPORT,229,0,1
+1772923869744,164,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-4,text,true,,2492,152,3,28,http://localhost:8080/api/events,164,0,0
+1772923869684,227,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-6,text,true,,677,170,9,28,http://localhost:8080/api/events/search?type=SPORT,227,0,0
+1772923869764,156,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-7,text,true,,2492,152,9,28,http://localhost:8080/api/events,156,0,0
+1772923869699,222,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-10,text,true,,677,170,9,27,http://localhost:8080/api/events/search?type=SPORT,222,0,0
+1772923869774,149,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-14,text,true,,2492,152,8,27,http://localhost:8080/api/events,149,0,0
+1772923869744,188,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-11,text,true,,5570,152,9,28,http://localhost:8080/api/events,188,0,0
+1772923869782,152,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-7,text,true,,2492,152,7,28,http://localhost:8080/api/events,152,0,0
+1772923869774,162,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-8,text,true,,2492,152,9,28,http://localhost:8080/api/events,162,0,0
+1772923869734,216,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-6,text,true,,2492,152,7,28,http://localhost:8080/api/events,216,0,0
+1772923869234,721,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-3,text,true,,2492,152,3,28,http://localhost:8080/api/events,721,0,0
+1772923869811,158,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-5,text,true,,2492,152,3,28,http://localhost:8080/api/events,158,0,1
+1772923869790,202,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-9,text,true,,677,170,9,28,http://localhost:8080/api/events/search?type=SPORT,202,0,0
+1772923869814,188,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-11,text,true,,5570,152,7,28,http://localhost:8080/api/events,188,0,1
+1772923869804,234,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-10,text,true,,5570,152,9,30,http://localhost:8080/api/events,234,0,0
+1772923869261,778,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-1,text,true,,5379,170,10,30,http://localhost:8080/api/events/search?type=SPORT,778,0,0
+1772923869882,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-10,text,true,,2492,152,8,29,http://localhost:8080/api/events,165,0,0
+1772923869882,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-13,text,true,,2492,152,9,29,http://localhost:8080/api/events,167,0,0
+1772923869881,174,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-9,text,true,,2492,152,8,29,http://localhost:8080/api/events,174,0,0
+1772923869857,203,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-8,text,true,,5570,152,8,29,http://localhost:8080/api/events,203,0,0
+1772923869845,224,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-13,text,true,,677,170,9,29,http://localhost:8080/api/events/search?type=SPORT,224,0,1
+1772923869923,146,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-14,text,true,,2492,152,9,29,http://localhost:8080/api/events,146,0,0
+1772923869822,251,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-2,text,true,,5570,152,8,29,http://localhost:8080/api/events,251,0,0
+1772923869863,213,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-7,text,true,,5379,170,9,29,http://localhost:8080/api/events/search?type=SPORT,213,0,0
+1772923869908,169,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-12,text,true,,5379,170,8,28,http://localhost:8080/api/events/search?type=SPORT,169,0,0
+1772923869921,159,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-10,text,true,,677,170,8,28,http://localhost:8080/api/events/search?type=SPORT,159,0,0
+1772923869892,191,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-4,text,true,,2492,152,10,28,http://localhost:8080/api/events,191,0,0
+1772923869932,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-11,text,true,,2492,152,9,27,http://localhost:8080/api/events,157,0,0
+1772923869886,206,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-12,text,true,,2492,152,9,27,http://localhost:8080/api/events,206,0,0
+1772923869937,163,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-8,text,true,,2492,152,9,27,http://localhost:8080/api/events,163,0,0
+1772923869872,234,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-11,text,true,,677,170,8,27,http://localhost:8080/api/events/search?type=SPORT,234,0,0
+1772923869956,167,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-3,text,true,,2492,152,3,27,http://localhost:8080/api/events,167,0,0
+1772923869908,217,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-4,text,true,,2492,152,3,27,http://localhost:8080/api/events,217,0,0
+1772923869969,159,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-5,text,true,,2492,152,3,27,http://localhost:8080/api/events,159,0,0
+1772923869935,194,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-7,text,true,,2492,152,7,27,http://localhost:8080/api/events,194,0,0
+1772923869911,227,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-6,text,true,,677,170,8,26,http://localhost:8080/api/events/search?type=SPORT,227,0,0
+1772923869950,194,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-6,text,true,,5570,152,6,25,http://localhost:8080/api/events,194,0,0
+1772923869926,228,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-15,text,true,,2492,152,9,24,http://localhost:8080/api/events,228,0,0
+1772923870015,156,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-12,text,true,,2492,152,5,24,http://localhost:8080/api/events,156,0,1
+1772923869992,184,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-9,text,true,,5379,170,7,24,http://localhost:8080/api/events/search?type=SPORT,184,0,0
+1772923869699,530,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-8,text,true,,5379,170,7,26,http://localhost:8080/api/events/search?type=SPORT,530,0,0
+1772923870050,187,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-13,text,true,,5570,152,10,26,http://localhost:8080/api/events,187,0,0
+1772923870039,208,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-10,text,true,,5570,152,10,26,http://localhost:8080/api/events,207,0,0
+1772923870092,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-12,text,true,,2492,152,9,25,http://localhost:8080/api/events,161,0,0
+1772923870089,164,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-11,text,true,,2492,152,9,25,http://localhost:8080/api/events,164,0,0
+1772923870056,203,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-9,text,true,,2492,152,6,24,http://localhost:8080/api/events,203,0,0
+1772923870047,215,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-10,text,true,,2492,152,6,24,http://localhost:8080/api/events,215,0,0
+1772923870100,163,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-8,text,true,,5570,152,8,24,http://localhost:8080/api/events,163,0,0
+1772923870003,261,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-11,text,true,,5570,152,6,23,http://localhost:8080/api/events,261,0,0
+1772923870106,166,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-11,text,true,,677,170,7,23,http://localhost:8080/api/events/search?type=SPORT,166,0,0
+1772923870015,259,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-14,text,true,,5379,170,7,23,http://localhost:8080/api/events/search?type=SPORT,259,0,1
+1772923870124,155,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-3,text,true,,2492,152,3,23,http://localhost:8080/api/events,155,0,0
+1772923870061,218,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-8,text,true,,2492,152,6,23,http://localhost:8080/api/events,218,0,0
+1772923870077,205,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-12,text,true,,677,170,7,22,http://localhost:8080/api/events/search?type=SPORT,205,0,0
+1772923870129,158,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-5,text,true,,2492,152,3,22,http://localhost:8080/api/events,158,0,0
+1772923870070,224,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-13,text,true,,677,170,7,22,http://localhost:8080/api/events/search?type=SPORT,224,0,0
+1772923870070,224,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-14,text,true,,2492,152,7,22,http://localhost:8080/api/events,224,0,0
+1772923870075,224,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-16,text,true,,2492,152,7,22,http://localhost:8080/api/events,224,0,0
+1772923870080,219,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-10,text,true,,677,170,7,22,http://localhost:8080/api/events/search?type=SPORT,219,0,0
+1772923870125,185,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-4,text,true,,2492,152,4,22,http://localhost:8080/api/events,185,0,0
+1772923870154,179,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-15,text,true,,2492,152,7,21,http://localhost:8080/api/events,179,0,0
+1772923869691,683,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-9,text,true,,5570,152,7,22,http://localhost:8080/api/events,682,0,0
+1772923870238,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-13,text,true,,2492,152,8,23,http://localhost:8080/api/events,154,0,0
+1772923870178,223,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-15,text,true,,5379,170,7,23,http://localhost:8080/api/events/search?type=SPORT,223,0,0
+1772923870259,145,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-9,text,true,,2492,152,5,23,http://localhost:8080/api/events,145,0,0
+1772923870254,153,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-12,text,true,,2492,152,8,22,http://localhost:8080/api/events,153,0,0
+1772923870172,236,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-12,text,true,,2492,152,4,21,http://localhost:8080/api/events,236,0,0
+1772923870221,211,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-13,text,true,,5570,152,5,22,http://localhost:8080/api/events,211,0,0
+1772923870274,158,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-14,text,true,,677,170,7,22,http://localhost:8080/api/events/search?type=SPORT,158,0,0
+1772923870230,203,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-8,text,true,,5379,170,7,22,http://localhost:8080/api/events/search?type=SPORT,203,0,0
+1772923870227,210,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-17,text,true,,5570,152,7,21,http://localhost:8080/api/events,210,0,0
+1772923870264,175,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-11,text,true,,5570,152,5,21,http://localhost:8080/api/events,175,0,0
+1772923870279,166,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-3,text,true,,2492,152,3,21,http://localhost:8080/api/events,165,0,0
+1772923870299,150,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-16,text,true,,2492,152,7,20,http://localhost:8080/api/events,150,0,0
+1772923870310,155,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-6,text,true,,2492,152,2,20,http://localhost:8080/api/events,155,0,0
+1772923870263,210,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-10,text,true,,2492,152,5,20,http://localhost:8080/api/events,210,0,0
+1772923870287,201,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-5,text,true,,5570,152,2,20,http://localhost:8080/api/events,201,0,0
+1772923870273,218,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-11,text,true,,677,170,6,20,http://localhost:8080/api/events/search?type=SPORT,218,0,0
+1772923870282,212,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-12,text,true,,677,170,5,19,http://localhost:8080/api/events/search?type=SPORT,212,0,0
+1772923870334,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-15,text,true,,2492,152,7,19,http://localhost:8080/api/events,160,0,0
+1772923870294,206,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-14,text,true,,5570,152,7,19,http://localhost:8080/api/events,206,0,0
+1772923870346,158,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-16,text,true,,677,170,5,19,http://localhost:8080/api/events/search?type=SPORT,158,0,1
+1772923870294,214,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-13,text,true,,677,170,5,19,http://localhost:8080/api/events/search?type=SPORT,214,0,0
+1772923870374,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-9,text,true,,2492,152,8,21,http://localhost:8080/api/events,167,0,0
+1772923870378,215,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-18,text,true,,5570,152,7,20,http://localhost:8080/api/events,215,0,0
+1772923870414,181,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-14,text,true,,5570,152,5,20,http://localhost:8080/api/events,181,0,1
+1772923870439,156,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-11,text,true,,2492,152,5,20,http://localhost:8080/api/events,156,0,0
+1772923870402,194,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-15,text,true,,5379,170,6,20,http://localhost:8080/api/events/search?type=SPORT,194,0,0
+1772923870466,152,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-6,text,true,,2492,152,2,21,http://localhost:8080/api/events,152,0,0
+1772923870408,210,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-12,text,true,,2492,152,6,21,http://localhost:8080/api/events,210,0,0
+1772923870438,186,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-17,text,true,,5570,152,7,21,http://localhost:8080/api/events,186,0,0
+1772923870449,200,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-16,text,true,,2492,152,7,21,http://localhost:8080/api/events,200,0,0
+1772923870393,256,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-13,text,true,,5570,152,7,21,http://localhost:8080/api/events,256,0,0
+1772923870432,218,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-14,text,true,,5379,170,6,20,http://localhost:8080/api/events/search?type=SPORT,218,0,0
+1772923870505,149,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-16,text,true,,677,170,6,20,http://localhost:8080/api/events/search?type=SPORT,149,0,0
+1772923870500,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-14,text,true,,2492,152,6,20,http://localhost:8080/api/events,154,0,0
+1772923870432,228,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-13,text,true,,2492,152,6,19,http://localhost:8080/api/events,228,0,0
+1772923870473,213,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-10,text,true,,2492,152,6,21,http://localhost:8080/api/events,213,0,0
+1772923870494,203,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-12,text,true,,5379,170,7,20,http://localhost:8080/api/events/search?type=SPORT,203,0,0
+1772923870488,213,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-5,text,true,,2492,152,2,19,http://localhost:8080/api/events,213,0,0
+1772923870494,212,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-15,text,true,,2492,152,6,18,http://localhost:8080/api/events,212,0,0
+1772923870513,195,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-17,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,195,0,0
+1772923870509,224,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-13,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,223,0,0
+1772923870525,213,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-19,text,true,,2492,152,6,18,http://localhost:8080/api/events,213,0,0
+1772923870593,165,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-18,text,true,,2492,152,6,18,http://localhost:8080/api/events,165,0,0
+1772923870596,186,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-15,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,186,0,0
+1772923870595,199,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-11,text,true,,5570,152,5,18,http://localhost:8080/api/events,199,0,0
+1772923870625,172,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-17,text,true,,5570,152,6,17,http://localhost:8080/api/events,171,0,0
+1772923870649,156,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-16,text,true,,2492,152,6,17,http://localhost:8080/api/events,156,0,0
+1772923870619,187,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-12,text,true,,5570,152,4,17,http://localhost:8080/api/events,187,0,0
+1772923870655,154,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-16,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,154,0,0
+1772923870661,153,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-13,text,true,,2492,152,4,18,http://localhost:8080/api/events,153,0,0
+1772923870616,199,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-15,text,true,,5570,152,5,19,http://localhost:8080/api/events,199,0,1
+1772923870595,222,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-14,text,true,,2492,152,5,19,http://localhost:8080/api/events,222,0,0
+1772923870650,192,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-14,text,true,,5379,170,6,20,http://localhost:8080/api/events/search?type=SPORT,192,0,0
+1772923870619,225,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-6,text,true,,5570,152,2,20,http://localhost:8080/api/events,225,0,0
+1772923870677,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-20,text,true,,2492,152,7,20,http://localhost:8080/api/events,168,0,0
+1772923870708,150,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-17,text,true,,677,170,7,21,http://localhost:8080/api/events/search?type=SPORT,150,0,0
+1772923870706,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-15,text,true,,2492,152,7,21,http://localhost:8080/api/events,159,0,0
+1772923870733,152,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-13,text,true,,677,170,7,20,http://localhost:8080/api/events/search?type=SPORT,152,0,0
+1772923870679,220,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-18,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,220,0,0
+1772923870739,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-19,text,true,,2492,152,6,19,http://localhost:8080/api/events,171,0,0
+1772923870759,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-18,text,true,,2492,152,6,19,http://localhost:8080/api/events,167,0,0
+1772923870782,188,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-15,text,true,,5379,170,6,19,http://localhost:8080/api/events/search?type=SPORT,188,0,0
+1772923870806,165,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-16,text,true,,2492,152,6,19,http://localhost:8080/api/events,165,0,0
+1772923870814,166,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-13,text,true,,2492,152,5,19,http://localhost:8080/api/events,166,0,0
+1772923870816,169,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-15,text,true,,2492,152,5,19,http://localhost:8080/api/events,169,0,0
+1772923870824,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-21,text,true,,2492,152,6,19,http://localhost:8080/api/events,161,0,1
+1772923870808,183,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-7,text,true,,5570,152,2,19,http://localhost:8080/api/events,183,0,1
+1772923870818,176,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-14,text,true,,5570,152,5,19,http://localhost:8080/api/events,176,0,0
+1772923870806,191,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-12,text,true,,5570,152,5,19,http://localhost:8080/api/events,191,0,0
+1772923870842,163,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-14,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,162,0,0
+1772923870797,209,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-17,text,true,,5570,152,6,17,http://localhost:8080/api/events,209,0,0
+1772923870809,200,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-16,text,true,,5379,170,5,17,http://localhost:8080/api/events/search?type=SPORT,200,0,0
+1772923870845,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-20,text,true,,2492,152,6,18,http://localhost:8080/api/events,168,0,0
+1772923870814,205,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-16,text,true,,5570,152,5,19,http://localhost:8080/api/events,205,0,1
+1772923870845,196,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-6,text,true,,2492,152,2,19,http://localhost:8080/api/events,196,0,0
+1772923870848,198,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-19,text,true,,5379,170,6,19,http://localhost:8080/api/events/search?type=SPORT,198,0,0
+1772923870899,161,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-18,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,161,0,0
+1772923870858,215,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-17,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,215,0,0
+1772923870926,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-18,text,true,,2492,152,6,19,http://localhost:8080/api/events,157,0,0
+1772923870910,179,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-19,text,true,,2492,152,6,19,http://localhost:8080/api/events,179,0,0
+1772923870985,159,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-15,text,true,,5570,152,5,20,http://localhost:8080/api/events,159,0,0
+1772923870992,152,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-7,text,true,,2492,152,2,20,http://localhost:8080/api/events,152,0,0
+1772923870985,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-21,text,true,,2492,152,7,20,http://localhost:8080/api/events,161,0,0
+1772923870980,166,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-13,text,true,,2492,152,5,20,http://localhost:8080/api/events,166,0,0
+1772923871006,153,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-17,text,true,,2492,152,7,19,http://localhost:8080/api/events,153,0,0
+1772923871013,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-20,text,true,,2492,152,6,18,http://localhost:8080/api/events,152,0,0
+1772923871019,146,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-16,text,true,,2492,152,4,18,http://localhost:8080/api/events,146,0,0
+1772923870970,199,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-15,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,199,0,0
+1772923871013,161,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-17,text,true,,2492,152,4,17,http://localhost:8080/api/events,161,0,1
+1772923870979,196,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-22,text,true,,5570,152,6,17,http://localhost:8080/api/events,196,0,1
+1772923871013,165,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-20,text,true,,677,170,5,17,http://localhost:8080/api/events/search?type=SPORT,165,0,0
+1772923870994,212,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-14,text,true,,5570,152,4,18,http://localhost:8080/api/events,212,0,0
+1772923871010,199,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-16,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,199,0,0
+1772923871060,163,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-18,text,true,,677,170,5,18,http://localhost:8080/api/events/search?type=SPORT,163,0,0
+1772923871046,182,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-19,text,true,,5379,170,5,18,http://localhost:8080/api/events/search?type=SPORT,181,0,0
+1772923871083,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-18,text,true,,2492,152,6,18,http://localhost:8080/api/events,151,0,0
+1772923871042,194,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-6,text,true,,5570,152,2,17,http://localhost:8080/api/events,194,0,0
+1772923871090,148,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-19,text,true,,2492,152,5,16,http://localhost:8080/api/events,148,0,0
+1772923871073,193,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-17,text,true,,5379,170,5,16,http://localhost:8080/api/events/search?type=SPORT,193,0,0
+1772923871144,150,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-15,text,true,,2492,152,5,17,http://localhost:8080/api/events,150,0,0
+1772923871128,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-23,text,true,,2492,152,6,17,http://localhost:8080/api/events,168,0,1
+1772923871165,142,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-16,text,true,,2492,152,5,17,http://localhost:8080/api/events,142,0,0
+1772923871147,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-21,text,true,,2492,152,6,18,http://localhost:8080/api/events,167,0,0
+1772923871165,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-20,text,true,,2492,152,6,18,http://localhost:8080/api/events,157,0,0
+1772923871144,190,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-7,text,true,,5570,152,2,18,http://localhost:8080/api/events,190,0,0
+1772923871175,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-22,text,true,,2492,152,6,18,http://localhost:8080/api/events,161,0,0
+1772923871182,158,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-21,text,true,,677,170,5,18,http://localhost:8080/api/events/search?type=SPORT,158,0,0
+1772923871175,197,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-17,text,true,,5570,152,5,19,http://localhost:8080/api/events,197,0,0
+1772923871207,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-14,text,true,,2492,152,5,19,http://localhost:8080/api/events,165,0,0
+1772923871179,213,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-20,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,213,0,0
+1772923871215,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-18,text,true,,5570,152,4,18,http://localhost:8080/api/events,180,0,0
+1772923871223,179,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-18,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,179,0,0
+1772923871266,142,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-17,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,142,0,0
+1772923871238,170,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-19,text,true,,5570,152,6,18,http://localhost:8080/api/events,170,0,0
+1772923871228,181,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-19,text,true,,5379,170,5,16,http://localhost:8080/api/events/search?type=SPORT,181,0,0
+1772923871274,147,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-24,text,true,,2492,152,5,17,http://localhost:8080/api/events,147,0,1
+1772923871296,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-23,text,true,,2492,152,6,18,http://localhost:8080/api/events,160,0,0
+1772923871314,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-21,text,true,,2492,152,6,18,http://localhost:8080/api/events,155,0,0
+1772923871307,162,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-16,text,true,,2492,152,5,18,http://localhost:8080/api/events,162,0,0
+1772923871294,175,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-15,text,true,,5570,152,5,18,http://localhost:8080/api/events,175,0,0
+1772923871322,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-20,text,true,,2492,152,6,17,http://localhost:8080/api/events,168,0,0
+1772923871341,157,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-21,text,true,,677,170,5,16,http://localhost:8080/api/events/search?type=SPORT,157,0,0
+1772923871336,162,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-22,text,true,,2492,152,5,16,http://localhost:8080/api/events,162,0,0
+1772923871334,165,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-7,text,true,,2492,152,2,16,http://localhost:8080/api/events,165,0,0
+1772923871311,188,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-8,text,true,,5570,152,2,16,http://localhost:8080/api/events,188,0,1
+1772923871350,168,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-22,text,true,,677,170,6,17,http://localhost:8080/api/events/search?type=SPORT,168,0,1
+1772923871393,159,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-20,text,true,,677,170,6,17,http://localhost:8080/api/events/search?type=SPORT,159,0,0
+1772923871402,161,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-18,text,true,,677,170,6,17,http://localhost:8080/api/events/search?type=SPORT,161,0,0
+1772923871410,159,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-19,text,true,,677,170,5,16,http://localhost:8080/api/events/search?type=SPORT,159,0,0
+1772923871372,197,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-17,text,true,,5570,152,4,16,http://localhost:8080/api/events,197,0,0
+1772923871396,177,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-18,text,true,,5570,152,4,16,http://localhost:8080/api/events,177,0,0
+1772923871414,160,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-19,text,true,,5570,152,4,16,http://localhost:8080/api/events,160,0,1
+1772923871426,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-25,text,true,,2492,152,6,17,http://localhost:8080/api/events,159,0,0
+1772923871470,142,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-16,text,true,,2492,152,4,17,http://localhost:8080/api/events,142,0,0
+1772923871469,165,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-21,text,true,,2492,152,6,17,http://localhost:8080/api/events,165,0,0
+1772923871456,178,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-23,text,true,,5570,152,6,17,http://localhost:8080/api/events,178,0,0
+1772923871422,214,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-24,text,true,,2492,152,5,16,http://localhost:8080/api/events,214,0,0
+1772923871519,145,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-22,text,true,,677,170,5,16,http://localhost:8080/api/events/search?type=SPORT,145,0,0
+1772923871498,179,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-21,text,true,,5379,170,5,16,http://localhost:8080/api/events/search?type=SPORT,179,0,0
+1772923871498,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-22,text,true,,5570,152,5,16,http://localhost:8080/api/events,182,0,0
+1772923871515,175,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-23,text,true,,5379,170,6,17,http://localhost:8080/api/events/search?type=SPORT,175,0,1
+1772923871499,211,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-7,text,true,,5570,152,2,17,http://localhost:8080/api/events,211,0,0
+1772923871499,213,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-8,text,true,,2492,152,1,16,http://localhost:8080/api/events,213,0,0
+1772923871569,152,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-19,text,true,,677,170,6,16,http://localhost:8080/api/events/search?type=SPORT,152,0,0
+1772923871569,158,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-17,text,true,,2492,152,4,16,http://localhost:8080/api/events,158,0,0
+1772923871573,154,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-18,text,true,,2492,152,4,16,http://localhost:8080/api/events,154,0,0
+1772923871576,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-26,text,true,,2492,152,6,16,http://localhost:8080/api/events,154,0,1
+1772923871575,160,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-19,text,true,,2492,152,4,16,http://localhost:8080/api/events,160,0,0
+1772923871585,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-25,text,true,,2492,152,6,16,http://localhost:8080/api/events,151,0,0
+1772923871552,212,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-20,text,true,,677,170,5,16,http://localhost:8080/api/events/search?type=SPORT,212,0,0
+1772923871636,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-24,text,true,,5570,152,6,18,http://localhost:8080/api/events,182,0,0
+1772923871634,209,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-23,text,true,,5570,152,6,18,http://localhost:8080/api/events,209,0,0
+1772923871678,172,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-21,text,true,,5379,170,6,19,http://localhost:8080/api/events/search?type=SPORT,172,0,0
+1772923871664,186,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-22,text,true,,5379,170,6,19,http://localhost:8080/api/events/search?type=SPORT,186,0,0
+1772923871682,170,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-24,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,170,0,1
+1772923871680,178,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-22,text,true,,5570,152,6,19,http://localhost:8080/api/events,178,0,0
+1772923871615,251,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-20,text,true,,5570,152,5,18,http://localhost:8080/api/events,251,0,1
+1772923871691,183,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-23,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,183,0,0
+1772923871724,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-27,text,true,,2492,152,6,19,http://localhost:8080/api/events,154,0,1
+1772923871736,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-25,text,true,,2492,152,6,19,http://localhost:8080/api/events,152,0,0
+1772923871728,163,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-18,text,true,,2492,152,5,19,http://localhost:8080/api/events,163,0,0
+1772923871728,163,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-17,text,true,,2492,152,5,19,http://localhost:8080/api/events,163,0,0
+1772923871731,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-26,text,true,,2492,152,6,18,http://localhost:8080/api/events,167,0,0
+1772923871736,173,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-19,text,true,,2492,152,4,18,http://localhost:8080/api/events,173,0,0
+1772923871713,196,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-8,text,true,,5570,152,2,18,http://localhost:8080/api/events,196,0,0
+1772923871765,153,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-20,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,153,0,0
+1772923871814,178,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-21,text,true,,5570,152,4,17,http://localhost:8080/api/events,178,0,0
+1772923871819,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-24,text,true,,5570,152,6,17,http://localhost:8080/api/events,183,0,0
+1772923871852,161,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-24,text,true,,677,170,5,17,http://localhost:8080/api/events/search?type=SPORT,161,0,0
+1772923871811,203,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-9,text,true,,5570,152,2,18,http://localhost:8080/api/events,203,0,1
+1772923871850,167,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-22,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,167,0,0
+1772923871877,145,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-28,text,true,,2492,152,6,19,http://localhost:8080/api/events,145,0,0
+1772923871867,157,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-20,text,true,,2492,152,5,19,http://localhost:8080/api/events,157,0,0
+1772923871850,178,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-21,text,true,,5379,170,6,20,http://localhost:8080/api/events/search?type=SPORT,178,0,0
+1772923871843,185,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-23,text,true,,5570,152,7,20,http://localhost:8080/api/events,185,0,0
+1772923871892,138,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-18,text,true,,2492,152,5,18,http://localhost:8080/api/events,138,0,0
+1772923871878,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-27,text,true,,2492,152,6,17,http://localhost:8080/api/events,161,0,0
+1772923871874,176,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-23,text,true,,5379,170,5,17,http://localhost:8080/api/events/search?type=SPORT,176,0,0
+1772923871888,163,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-25,text,true,,2492,152,6,17,http://localhost:8080/api/events,163,0,0
+1772923871850,203,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-25,text,true,,5379,170,5,17,http://localhost:8080/api/events/search?type=SPORT,203,0,0
+1772923871899,156,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-26,text,true,,2492,152,6,17,http://localhost:8080/api/events,156,0,0
+1772923871910,154,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-19,text,true,,2492,152,4,17,http://localhost:8080/api/events,154,0,0
+1772923871910,181,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-8,text,true,,5570,152,2,17,http://localhost:8080/api/events,181,0,0
+1772923872002,180,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-24,text,true,,2492,152,7,18,http://localhost:8080/api/events,180,0,0
+1772923872014,171,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-22,text,true,,2492,152,4,17,http://localhost:8080/api/events,171,0,0
+1772923872015,175,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-26,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,175,0,1
+1772923872014,180,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-9,text,true,,2492,152,2,18,http://localhost:8080/api/events,180,0,0
+1772923872017,179,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-22,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,179,0,0
+1772923871993,207,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-21,text,true,,5570,152,4,17,http://localhost:8080/api/events,206,0,0
+1772923872013,202,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-24,text,true,,5379,170,5,17,http://localhost:8080/api/events/search?type=SPORT,201,0,0
+1772923872053,166,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-25,text,true,,677,170,5,18,http://localhost:8080/api/events/search?type=SPORT,166,0,0
+1772923872025,198,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-20,text,true,,5570,152,5,18,http://localhost:8080/api/events,198,0,0
+1772923872051,173,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-23,text,true,,677,170,5,18,http://localhost:8080/api/events/search?type=SPORT,173,0,0
+1772923872056,173,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-26,text,true,,2492,152,6,18,http://localhost:8080/api/events,173,0,0
+1772923872051,179,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-25,text,true,,5570,152,6,18,http://localhost:8080/api/events,179,0,0
+1772923872023,207,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-28,text,true,,5570,152,6,18,http://localhost:8080/api/events,207,0,0
+1772923872040,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-27,text,true,,5570,152,5,17,http://localhost:8080/api/events,195,0,0
+1772923872025,221,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-29,text,true,,5570,152,5,17,http://localhost:8080/api/events,221,0,0
+1772923872064,193,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-19,text,true,,2492,152,5,17,http://localhost:8080/api/events,193,0,0
+1772923872091,200,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-8,text,true,,2492,152,2,16,http://localhost:8080/api/events,200,0,0
+1772923872229,209,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-26,text,true,,2492,152,6,19,http://localhost:8080/api/events,209,0,0
+1772923872185,254,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-22,text,true,,5570,152,5,18,http://localhost:8080/api/events,254,0,0
+1772923872191,249,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-26,text,true,,5379,170,6,18,http://localhost:8080/api/events/search?type=SPORT,249,0,0
+1772923872224,220,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-23,text,true,,677,170,6,18,http://localhost:8080/api/events/search?type=SPORT,220,0,0
+1772923872219,226,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-25,text,true,,677,170,5,17,http://localhost:8080/api/events/search?type=SPORT,226,0,0
+1772923872200,245,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-21,text,true,,5570,152,5,17,http://localhost:8080/api/events,245,0,0
+1772923872218,227,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-23,text,true,,2492,152,5,17,http://localhost:8080/api/events,227,0,1
+1772923872230,217,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-28,text,true,,2492,152,5,17,http://localhost:8080/api/events,217,0,0
+1772923872187,261,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-27,text,true,,5379,170,5,17,http://localhost:8080/api/events/search?type=SPORT,261,0,1
+1772923872223,227,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-20,text,true,,5570,152,5,17,http://localhost:8080/api/events,227,0,0
+1772923872246,204,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-29,text,true,,2492,152,5,17,http://localhost:8080/api/events,204,0,0
+1772923872194,257,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-9,text,true,,5570,152,2,17,http://localhost:8080/api/events,257,0,0
+1772923872179,272,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-30,text,true,,5570,152,5,17,http://localhost:8080/api/events,272,0,1
+1772923872215,237,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-24,text,true,,677,170,5,17,http://localhost:8080/api/events/search?type=SPORT,237,0,0
+1772923872329,266,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-31,text,true,,5570,152,6,19,http://localhost:8080/api/events,266,0,1
+1772923872312,284,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-10,text,true,,5570,152,2,19,http://localhost:8080/api/events,284,0,1
+1772923872452,175,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-24,text,true,,677,170,6,20,http://localhost:8080/api/events/search?type=SPORT,175,0,0
+1772923872451,179,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-30,text,true,,2492,152,7,20,http://localhost:8080/api/events,179,0,0
+1772923872447,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-28,text,true,,2492,152,7,20,http://localhost:8080/api/events,183,0,0
+1772923872440,194,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-22,text,true,,2492,152,6,20,http://localhost:8080/api/events,194,0,0
+1772923872450,185,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-20,text,true,,2492,152,6,20,http://localhost:8080/api/events,185,0,0
+1772923872445,190,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-21,text,true,,5570,152,6,20,http://localhost:8080/api/events,190,0,0
+1772923872445,193,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-23,text,true,,2492,152,5,19,http://localhost:8080/api/events,193,0,0
+1772923872416,232,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-24,text,true,,5570,152,5,19,http://localhost:8080/api/events,232,0,1
+1772923872440,208,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-26,text,true,,677,170,5,19,http://localhost:8080/api/events/search?type=SPORT,208,0,0
+1772923872352,301,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-28,text,true,,5379,170,5,19,http://localhost:8080/api/events/search?type=SPORT,301,0,1
+1772923872451,204,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-29,text,true,,5570,152,7,19,http://localhost:8080/api/events,204,0,0
+1772923872448,209,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-27,text,true,,5379,170,5,19,http://localhost:8080/api/events/search?type=SPORT,209,0,0
+1772923872445,236,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-25,text,true,,5379,170,5,19,http://localhost:8080/api/events/search?type=SPORT,235,0,0
+1772923872517,164,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-29,text,true,,677,170,5,19,http://localhost:8080/api/events/search?type=SPORT,164,0,0
+1772923872474,212,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-32,text,true,,2492,152,7,20,http://localhost:8080/api/events,212,0,1
+1772923872595,186,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-31,text,true,,5570,152,8,21,http://localhost:8080/api/events,186,0,0
+1772923872630,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-28,text,true,,2492,152,8,21,http://localhost:8080/api/events,155,0,0
+1772923872636,149,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-21,text,true,,2492,152,5,21,http://localhost:8080/api/events,149,0,0
+1772923872596,190,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-10,text,true,,5570,152,2,19,http://localhost:8080/api/events,190,0,0
+1772923872630,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-30,text,true,,2492,152,7,19,http://localhost:8080/api/events,160,0,0
+1772923872655,137,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-29,text,true,,2492,152,7,19,http://localhost:8080/api/events,137,0,0
+1772923872236,565,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-27,text,true,,5570,152,7,19,http://localhost:8080/api/events,565,0,0
+1772923872653,149,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-28,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,149,0,0
+1772923872617,186,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-25,text,true,,5570,152,4,19,http://localhost:8080/api/events,186,0,0
+1772923872648,156,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-26,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,156,0,0
+1772923872634,170,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-22,text,true,,2492,152,4,19,http://localhost:8080/api/events,170,0,0
+1772923872648,163,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-24,text,true,,2492,152,4,19,http://localhost:8080/api/events,163,0,0
+1772923872657,155,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-27,text,true,,677,170,6,19,http://localhost:8080/api/events/search?type=SPORT,155,0,0
+1772923872629,209,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-33,text,true,,5570,152,7,20,http://localhost:8080/api/events,209,0,0
+1772923872639,199,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-23,text,true,,5570,152,5,20,http://localhost:8080/api/events,199,0,0
+1772923872683,161,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-30,text,true,,677,170,6,20,http://localhost:8080/api/events/search?type=SPORT,161,0,0
+1772923872681,179,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-29,text,true,,5379,170,6,20,http://localhost:8080/api/events/search?type=SPORT,179,0,0
+1772923872686,186,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-32,text,true,,2492,152,7,20,http://localhost:8080/api/events,186,0,0
+1772923872681,206,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-25,text,true,,5379,170,6,20,http://localhost:8080/api/events/search?type=SPORT,206,0,0
+1772923872774,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-34,text,true,,2492,152,8,20,http://localhost:8080/api/events,158,0,1
+1772923872786,155,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-10,text,true,,2492,152,2,20,http://localhost:8080/api/events,155,0,0
+1772923872790,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-30,text,true,,2492,152,8,20,http://localhost:8080/api/events,154,0,0
+1772923872792,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-29,text,true,,2492,152,8,20,http://localhost:8080/api/events,154,0,0
+1772923872801,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-27,text,true,,2492,152,7,19,http://localhost:8080/api/events,151,0,0
+1772923872804,157,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-26,text,true,,677,170,5,18,http://localhost:8080/api/events/search?type=SPORT,157,0,0
+1772923872811,162,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-24,text,true,,2492,152,5,17,http://localhost:8080/api/events,162,0,0
+1772923872815,159,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-26,text,true,,2492,152,5,17,http://localhost:8080/api/events,159,0,0
+1772923872802,174,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-28,text,true,,5379,170,4,17,http://localhost:8080/api/events/search?type=SPORT,174,0,0
+1772923872781,203,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-31,text,true,,5570,152,6,17,http://localhost:8080/api/events,203,0,0
+1772923872838,150,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-33,text,true,,2492,152,6,17,http://localhost:8080/api/events,150,0,0
+1772923872803,195,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-25,text,true,,5570,152,5,17,http://localhost:8080/api/events,195,0,0
+1772923872804,204,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-22,text,true,,5570,152,5,17,http://localhost:8080/api/events,204,0,0
+1772923872839,170,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-23,text,true,,2492,152,4,16,http://localhost:8080/api/events,170,0,0
+1772923872844,168,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-30,text,true,,677,170,4,16,http://localhost:8080/api/events/search?type=SPORT,168,0,0
+1772923872872,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-32,text,true,,2492,152,6,17,http://localhost:8080/api/events,152,0,0
+1772923872860,176,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-29,text,true,,677,170,4,17,http://localhost:8080/api/events/search?type=SPORT,175,0,0
+1772923872451,587,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-9,text,true,,2492,152,2,17,http://localhost:8080/api/events,587,0,0
+1772923872812,240,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-27,text,true,,5379,170,4,17,http://localhost:8080/api/events/search?type=SPORT,239,0,0
+1772923872924,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-35,text,true,,2492,152,7,18,http://localhost:8080/api/events,155,0,0
+1772923872941,150,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-10,text,true,,2492,152,2,18,http://localhost:8080/api/events,150,0,0
+1772923872932,199,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-34,text,true,,5570,152,7,18,http://localhost:8080/api/events,199,0,0
+1772923872945,198,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-30,text,true,,5570,152,7,18,http://localhost:8080/api/events,198,0,0
+1772923872973,178,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-24,text,true,,5570,152,5,17,http://localhost:8080/api/events,178,0,0
+1772923873009,145,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-23,text,true,,2492,152,5,17,http://localhost:8080/api/events,145,0,0
+1772923872974,183,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-26,text,true,,5570,152,4,16,http://localhost:8080/api/events,183,0,0
+1772923873012,154,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-30,text,true,,677,170,4,16,http://localhost:8080/api/events/search?type=SPORT,154,0,0
+1772923872984,185,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-31,text,true,,5570,152,6,16,http://localhost:8080/api/events,185,0,0
+1772923872988,185,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-33,text,true,,5570,152,6,16,http://localhost:8080/api/events,185,0,0
+1772923872976,201,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-28,text,true,,5379,170,4,16,http://localhost:8080/api/events/search?type=SPORT,201,0,0
+1772923872999,182,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-25,text,true,,2492,152,4,16,http://localhost:8080/api/events,182,0,0
+1772923873019,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-27,text,true,,2492,152,4,16,http://localhost:8080/api/events,165,0,1
+1772923873036,158,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-29,text,true,,677,170,4,16,http://localhost:8080/api/events/search?type=SPORT,158,0,0
+1772923873052,155,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-27,text,true,,677,170,4,16,http://localhost:8080/api/events/search?type=SPORT,155,0,0
+1772923873039,173,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-9,text,true,,2492,152,2,15,http://localhost:8080/api/events,173,0,0
+1772923873024,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-32,text,true,,5570,152,6,15,http://localhost:8080/api/events,195,0,0
+1772923873079,150,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-35,text,true,,2492,152,7,16,http://localhost:8080/api/events,150,0,0
+1772923873076,176,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-36,text,true,,5570,152,7,16,http://localhost:8080/api/events,176,0,1
+1772923873131,143,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-34,text,true,,2492,152,7,16,http://localhost:8080/api/events,143,0,0
+1772923873092,182,GET /api/events - List All Events,200,,Low Load - 10 Users (GET /api/events) 1-10,text,true,,5570,152,1,16,http://localhost:8080/api/events,182,0,0
+1772923873173,144,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-33,text,true,,2492,152,7,15,http://localhost:8080/api/events,144,0,0
+1772923873152,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-24,text,true,,2492,152,5,15,http://localhost:8080/api/events,165,0,0
+1772923873157,169,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-26,text,true,,5570,152,4,14,http://localhost:8080/api/events,169,0,0
+1772923873169,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-31,text,true,,2492,152,7,14,http://localhost:8080/api/events,157,0,0
+1772923873184,157,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-27,text,true,,2492,152,4,13,http://localhost:8080/api/events,157,0,0
+1772923873178,179,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-28,text,true,,5379,170,3,13,http://localhost:8080/api/events/search?type=SPORT,179,0,0
+1772923873166,207,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-30,text,true,,5379,170,2,12,http://localhost:8080/api/events/search?type=SPORT,207,0,0
+1772923873181,195,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-25,text,true,,2492,152,4,12,http://localhost:8080/api/events,195,0,0
+1772923873229,156,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-35,text,true,,2492,152,7,13,http://localhost:8080/api/events,156,0,0
+1772923873195,196,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-29,text,true,,5379,170,2,13,http://localhost:8080/api/events/search?type=SPORT,196,0,0
+1772923873228,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-37,text,true,,5570,152,7,12,http://localhost:8080/api/events,169,0,1
+1772923873219,184,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-32,text,true,,2492,152,7,12,http://localhost:8080/api/events,184,0,0
+1772923873252,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-36,text,true,,2492,152,6,11,http://localhost:8080/api/events,161,0,0
+1772923873217,212,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-28,text,true,,5570,152,5,12,http://localhost:8080/api/events,212,0,1
+1772923873274,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-34,text,true,,2492,152,6,12,http://localhost:8080/api/events,158,0,0
+1772923873317,148,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-33,text,true,,2492,152,6,12,http://localhost:8080/api/events,148,0,0
+1772923873326,175,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-26,text,true,,2492,152,5,11,http://localhost:8080/api/events,175,0,0
+1772923873341,160,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-27,text,true,,2492,152,5,11,http://localhost:8080/api/events,160,0,0
+1772923873373,147,GET /api/events/search?type=SPORT,200,,Search Endpoint - 30 Users (GET /api/events/search) 4-30,text,true,,677,170,1,11,http://localhost:8080/api/events/search?type=SPORT,147,0,0
+1772923873376,178,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-25,text,true,,5570,152,5,11,http://localhost:8080/api/events,178,0,0
+1772923873385,174,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-35,text,true,,5570,152,6,10,http://localhost:8080/api/events,174,0,0
+1772923873378,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-38,text,true,,5570,152,6,10,http://localhost:8080/api/events,183,0,0
+1772923873429,152,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-28,text,true,,2492,152,4,10,http://localhost:8080/api/events,152,0,0
+1772923873397,191,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-37,text,true,,5570,152,6,10,http://localhost:8080/api/events,191,0,0
+1772923873432,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-34,text,true,,2492,152,6,10,http://localhost:8080/api/events,159,0,0
+1772923873414,189,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-29,text,true,,5570,152,4,9,http://localhost:8080/api/events,189,0,1
+1772923873414,194,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-36,text,true,,5570,152,5,9,http://localhost:8080/api/events,194,0,0
+1772923873501,211,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-27,text,true,,5570,152,5,11,http://localhost:8080/api/events,211,0,0
+1772923873501,213,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-26,text,true,,5570,152,5,11,http://localhost:8080/api/events,213,0,0
+1772923873532,197,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-39,text,true,,5570,152,6,10,http://localhost:8080/api/events,197,0,0
+1772923873562,176,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-38,text,true,,5570,152,6,10,http://localhost:8080/api/events,176,0,0
+1772923873588,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-37,text,true,,2492,152,6,10,http://localhost:8080/api/events,155,0,0
+1772923873608,149,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-36,text,true,,2492,152,6,10,http://localhost:8080/api/events,148,0,0
+1772923873560,209,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-35,text,true,,5570,152,6,10,http://localhost:8080/api/events,209,0,0
+1772923873582,194,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-28,text,true,,5570,152,4,9,http://localhost:8080/api/events,194,0,0
+1772923873603,184,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-29,text,true,,5570,152,4,9,http://localhost:8080/api/events,184,0,0
+1772923873617,202,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-30,text,true,,5570,152,5,10,http://localhost:8080/api/events,202,0,0
+1772923873676,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-40,text,true,,5570,152,6,11,http://localhost:8080/api/events,195,0,1
+1772923873738,156,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-38,text,true,,2492,152,6,11,http://localhost:8080/api/events,156,0,0
+1772923873743,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-37,text,true,,5570,152,6,11,http://localhost:8080/api/events,152,0,0
+1772923873730,165,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-39,text,true,,5570,152,6,11,http://localhost:8080/api/events,165,0,0
+1772923873712,205,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-27,text,true,,5570,152,5,11,http://localhost:8080/api/events,205,0,0
+1772923873776,152,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-28,text,true,,2492,152,4,10,http://localhost:8080/api/events,152,0,0
+1772923873757,184,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-36,text,true,,5570,152,6,10,http://localhost:8080/api/events,184,0,0
+1772923873787,173,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-29,text,true,,5570,152,4,9,http://localhost:8080/api/events,173,0,0
+1772923873828,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-41,text,true,,2492,152,6,10,http://localhost:8080/api/events,157,0,0
+1772923873819,169,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-30,text,true,,5570,152,4,10,http://localhost:8080/api/events,169,0,0
+1772923873817,199,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-31,text,true,,5570,152,5,11,http://localhost:8080/api/events,199,0,1
+1772923873872,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-40,text,true,,5570,152,6,11,http://localhost:8080/api/events,167,0,0
+1772923873895,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-39,text,true,,2492,152,6,11,http://localhost:8080/api/events,158,0,0
+1772923873895,193,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-37,text,true,,5570,152,6,11,http://localhost:8080/api/events,193,0,0
+1772923873894,197,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-38,text,true,,5570,152,5,10,http://localhost:8080/api/events,197,0,0
+1772923873929,167,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-28,text,true,,5570,152,5,10,http://localhost:8080/api/events,167,0,0
+1772923873960,156,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-29,text,true,,2492,152,4,9,http://localhost:8080/api/events,156,0,0
+1772923873985,145,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-41,text,true,,2492,152,6,10,http://localhost:8080/api/events,145,0,0
+1772923873979,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-42,text,true,,5570,152,6,10,http://localhost:8080/api/events,159,0,0
+1772923873988,159,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-30,text,true,,2492,152,4,10,http://localhost:8080/api/events,159,0,0
+1772923874016,151,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-31,text,true,,2492,152,4,10,http://localhost:8080/api/events,151,0,0
+1772923874054,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-39,text,true,,5570,152,6,10,http://localhost:8080/api/events,154,0,0
+1772923874016,192,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-32,text,true,,5570,152,4,10,http://localhost:8080/api/events,192,0,0
+1772923874040,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-40,text,true,,5570,152,6,10,http://localhost:8080/api/events,168,0,0
+1772923874117,155,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-29,text,true,,2492,152,5,11,http://localhost:8080/api/events,155,0,0
+1772923874091,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-38,text,true,,5570,152,7,11,http://localhost:8080/api/events,195,0,0
+1772923874127,165,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-43,text,true,,5570,152,6,10,http://localhost:8080/api/events,165,0,1
+1772923874138,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-42,text,true,,2492,152,6,10,http://localhost:8080/api/events,160,0,0
+1772923874130,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-41,text,true,,5570,152,6,10,http://localhost:8080/api/events,171,0,0
+1772923874147,169,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-30,text,true,,2492,152,4,10,http://localhost:8080/api/events,168,0,0
+1772923874168,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-31,text,true,,2492,152,4,10,http://localhost:8080/api/events,165,0,0
+1772923874216,156,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-33,text,true,,2492,152,4,10,http://localhost:8080/api/events,156,0,0
+1772923874208,170,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-40,text,true,,2492,152,6,10,http://localhost:8080/api/events,170,0,0
+1772923874208,181,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-32,text,true,,5570,152,4,10,http://localhost:8080/api/events,181,0,0
+1772923874208,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-39,text,true,,5570,152,6,10,http://localhost:8080/api/events,182,0,0
+1772923874279,165,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-44,text,true,,5570,152,6,11,http://localhost:8080/api/events,165,0,0
+1772923874292,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-43,text,true,,5570,152,6,11,http://localhost:8080/api/events,152,0,0
+1772923874298,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-42,text,true,,5570,152,6,11,http://localhost:8080/api/events,155,0,0
+1772923874301,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-41,text,true,,5570,152,6,11,http://localhost:8080/api/events,161,0,0
+1772923874316,154,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-30,text,true,,5570,152,5,11,http://localhost:8080/api/events,154,0,0
+1772923874333,156,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-31,text,true,,2492,152,4,10,http://localhost:8080/api/events,156,0,0
+1772923874378,148,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-40,text,true,,2492,152,6,10,http://localhost:8080/api/events,148,0,0
+1772923874373,172,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-33,text,true,,5570,152,4,9,http://localhost:8080/api/events,172,0,0
+1772923874389,174,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-32,text,true,,5570,152,4,9,http://localhost:8080/api/events,174,0,0
+1772923874416,155,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-34,text,true,,2492,152,4,9,http://localhost:8080/api/events,155,0,1
+1772923874430,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-45,text,true,,5570,152,6,10,http://localhost:8080/api/events,167,0,0
+1772923874463,153,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-41,text,true,,2492,152,6,11,http://localhost:8080/api/events,153,0,0
+1772923874444,174,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-43,text,true,,5570,152,5,10,http://localhost:8080/api/events,174,0,0
+1772923874444,177,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-44,text,true,,5570,152,5,10,http://localhost:8080/api/events,177,0,0
+1772923874453,170,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-42,text,true,,5570,152,5,10,http://localhost:8080/api/events,170,0,0
+1772923874489,143,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-31,text,true,,2492,152,5,10,http://localhost:8080/api/events,143,0,0
+1772923874563,151,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-32,text,true,,2492,152,4,9,http://localhost:8080/api/events,151,0,0
+1772923874545,201,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-33,text,true,,5570,152,4,10,http://localhost:8080/api/events,201,0,0
+1772923874571,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-34,text,true,,5570,152,4,10,http://localhost:8080/api/events,180,0,0
+1772923874578,179,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-46,text,true,,5570,152,6,10,http://localhost:8080/api/events,179,0,0
+1772923874598,174,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-45,text,true,,5570,152,6,10,http://localhost:8080/api/events,174,0,0
+1772923874618,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-43,text,true,,2492,152,6,10,http://localhost:8080/api/events,161,0,0
+1772923874621,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-44,text,true,,2492,152,6,10,http://localhost:8080/api/events,158,0,0
+1772923874623,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-42,text,true,,5570,152,6,10,http://localhost:8080/api/events,167,0,0
+1772923874615,182,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-35,text,true,,5570,152,4,9,http://localhost:8080/api/events,182,0,0
+1772923874714,153,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-32,text,true,,2492,152,5,10,http://localhost:8080/api/events,153,0,0
+1772923874725,177,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-47,text,true,,5570,152,6,10,http://localhost:8080/api/events,177,0,1
+1772923874757,175,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-46,text,true,,5570,152,6,10,http://localhost:8080/api/events,174,0,0
+1772923874746,186,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-33,text,true,,5570,152,4,10,http://localhost:8080/api/events,186,0,0
+1772923874779,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-43,text,true,,2492,152,6,10,http://localhost:8080/api/events,160,0,0
+1772923874751,197,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-34,text,true,,5570,152,4,9,http://localhost:8080/api/events,197,0,0
+1772923874797,153,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-35,text,true,,5570,152,4,9,http://localhost:8080/api/events,153,0,0
+1772923874772,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-45,text,true,,5570,152,5,9,http://localhost:8080/api/events,182,0,0
+1772923874779,175,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-44,text,true,,5570,152,5,9,http://localhost:8080/api/events,175,0,0
+1772923874818,148,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-36,text,true,,2492,152,4,9,http://localhost:8080/api/events,148,0,1
+1772923874879,190,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-48,text,true,,5570,152,6,11,http://localhost:8080/api/events,190,0,0
+1772923874902,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-47,text,true,,5570,152,6,11,http://localhost:8080/api/events,182,0,0
+1772923874932,161,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-33,text,true,,2492,152,5,11,http://localhost:8080/api/events,161,0,0
+1772923874951,163,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-35,text,true,,2492,152,4,10,http://localhost:8080/api/events,163,0,0
+1772923874949,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-34,text,true,,5570,152,4,10,http://localhost:8080/api/events,180,0,0
+1772923874954,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-44,text,true,,5570,152,6,10,http://localhost:8080/api/events,182,0,0
+1772923874966,172,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-36,text,true,,5570,152,4,9,http://localhost:8080/api/events,172,0,0
+1772923874954,200,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-45,text,true,,5570,152,5,9,http://localhost:8080/api/events,200,0,0
+1772923875026,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-49,text,true,,2492,152,6,10,http://localhost:8080/api/events,157,0,0
+1772923874932,263,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-46,text,true,,5570,152,6,10,http://localhost:8080/api/events,263,0,0
+1772923875019,192,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-37,text,true,,5570,152,4,10,http://localhost:8080/api/events,192,0,0
+1772923875069,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-48,text,true,,2492,152,6,11,http://localhost:8080/api/events,161,0,0
+1772923875084,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-47,text,true,,5570,152,6,11,http://localhost:8080/api/events,195,0,0
+1772923875138,156,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-36,text,true,,2492,152,5,11,http://localhost:8080/api/events,156,0,0
+1772923875115,185,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-35,text,true,,5570,152,5,11,http://localhost:8080/api/events,185,0,0
+1772923875130,192,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-34,text,true,,5570,152,5,11,http://localhost:8080/api/events,192,0,0
+1772923875154,193,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-45,text,true,,5570,152,7,11,http://localhost:8080/api/events,193,0,0
+1772923875178,173,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-50,text,true,,5570,152,6,10,http://localhost:8080/api/events,173,0,1
+1772923875214,146,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-38,text,true,,2492,152,4,10,http://localhost:8080/api/events,146,0,1
+1772923875183,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-49,text,true,,5570,152,6,10,http://localhost:8080/api/events,182,0,0
+1772923875196,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-46,text,true,,5570,152,6,10,http://localhost:8080/api/events,171,0,0
+1772923875211,164,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-37,text,true,,2492,152,4,10,http://localhost:8080/api/events,164,0,0
+1772923875231,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-48,text,true,,5570,152,6,10,http://localhost:8080/api/events,169,0,0
+1772923875280,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-47,text,true,,2492,152,6,11,http://localhost:8080/api/events,155,0,0
+1772923875294,151,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-36,text,true,,2492,152,5,11,http://localhost:8080/api/events,151,0,0
+1772923875301,154,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-35,text,true,,5570,152,5,11,http://localhost:8080/api/events,154,0,0
+1772923875328,179,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-51,text,true,,5570,152,7,11,http://localhost:8080/api/events,179,0,1
+1772923875351,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-50,text,true,,5570,152,7,11,http://localhost:8080/api/events,159,0,0
+1772923875365,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-49,text,true,,2492,152,7,11,http://localhost:8080/api/events,151,0,0
+1772923875360,163,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-38,text,true,,5570,152,4,11,http://localhost:8080/api/events,163,0,0
+1772923875368,186,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-46,text,true,,5570,152,7,11,http://localhost:8080/api/events,186,0,0
+1772923875401,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-48,text,true,,2492,152,6,10,http://localhost:8080/api/events,158,0,0
+1772923875375,186,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-37,text,true,,5570,152,4,10,http://localhost:8080/api/events,186,0,0
+1772923875435,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-47,text,true,,2492,152,6,10,http://localhost:8080/api/events,159,0,0
+1772923875445,152,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-36,text,true,,2492,152,4,9,http://localhost:8080/api/events,152,0,0
+1772923875416,200,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-39,text,true,,5570,152,3,8,http://localhost:8080/api/events,200,0,0
+1772923875478,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-52,text,true,,2492,152,6,10,http://localhost:8080/api/events,171,0,1
+1772923875516,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-49,text,true,,5570,152,6,10,http://localhost:8080/api/events,158,0,0
+1772923875507,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-51,text,true,,5570,152,6,10,http://localhost:8080/api/events,182,0,0
+1772923875511,200,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-50,text,true,,5570,152,6,10,http://localhost:8080/api/events,200,0,0
+1772923875560,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-48,text,true,,5570,152,6,10,http://localhost:8080/api/events,154,0,0
+1772923875524,198,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-38,text,true,,5570,152,4,9,http://localhost:8080/api/events,198,0,0
+1772923875561,197,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-37,text,true,,5570,152,4,9,http://localhost:8080/api/events,197,0,0
+1772923875618,171,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-40,text,true,,5570,152,4,10,http://localhost:8080/api/events,171,0,0
+1772923875616,190,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-39,text,true,,5570,152,4,10,http://localhost:8080/api/events,190,0,0
+1772923875626,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-53,text,true,,5570,152,6,10,http://localhost:8080/api/events,183,0,1
+1772923875649,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-52,text,true,,5570,152,6,11,http://localhost:8080/api/events,168,0,0
+1772923875675,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-49,text,true,,2492,152,6,11,http://localhost:8080/api/events,152,0,0
+1772923875689,164,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-51,text,true,,2492,152,5,10,http://localhost:8080/api/events,164,0,0
+1772923875711,142,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-50,text,true,,2492,152,5,10,http://localhost:8080/api/events,142,0,0
+1772923875722,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-38,text,true,,5570,152,5,10,http://localhost:8080/api/events,180,0,0
+1772923875759,151,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-37,text,true,,2492,152,5,10,http://localhost:8080/api/events,151,0,0
+1772923875790,141,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-40,text,true,,2492,152,4,10,http://localhost:8080/api/events,141,0,0
+1772923875781,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-54,text,true,,5570,152,6,10,http://localhost:8080/api/events,160,0,0
+1772923875809,145,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-53,text,true,,2492,152,6,10,http://localhost:8080/api/events,145,0,0
+1772923875816,172,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-41,text,true,,5570,152,4,10,http://localhost:8080/api/events,172,0,1
+1772923875817,174,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-52,text,true,,5570,152,6,10,http://localhost:8080/api/events,174,0,0
+1772923875854,144,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-50,text,true,,2492,152,6,10,http://localhost:8080/api/events,144,0,0
+1772923875854,153,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-51,text,true,,5570,152,5,9,http://localhost:8080/api/events,153,0,0
+1772923875807,205,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-39,text,true,,5570,152,4,9,http://localhost:8080/api/events,204,0,0
+1772923875941,139,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-54,text,true,,2492,152,6,11,http://localhost:8080/api/events,139,0,0
+1772923875902,179,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-38,text,true,,5570,152,5,11,http://localhost:8080/api/events,179,0,0
+1772923875955,143,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-53,text,true,,2492,152,6,10,http://localhost:8080/api/events,143,0,0
+1772923875929,170,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-55,text,true,,5570,152,6,10,http://localhost:8080/api/events,170,0,1
+1772923875931,184,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-40,text,true,,5570,152,4,10,http://localhost:8080/api/events,184,0,0
+1772923875989,172,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-41,text,true,,5570,152,4,10,http://localhost:8080/api/events,172,0,0
+1772923876007,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-51,text,true,,5570,152,6,10,http://localhost:8080/api/events,160,0,0
+1772923875992,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-52,text,true,,5570,152,5,9,http://localhost:8080/api/events,182,0,0
+1772923876015,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-42,text,true,,2492,152,4,9,http://localhost:8080/api/events,165,0,0
+1772923876012,181,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-39,text,true,,5570,152,4,9,http://localhost:8080/api/events,181,0,0
+1772923876080,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-54,text,true,,2492,152,6,11,http://localhost:8080/api/events,157,0,0
+1772923876115,147,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-40,text,true,,2492,152,5,11,http://localhost:8080/api/events,147,0,0
+1772923876099,164,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-55,text,true,,5570,152,6,11,http://localhost:8080/api/events,164,0,0
+1772923876076,193,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-56,text,true,,5570,152,6,11,http://localhost:8080/api/events,193,0,0
+1772923876098,173,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-53,text,true,,2492,152,6,11,http://localhost:8080/api/events,173,0,0
+1772923876161,178,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-41,text,true,,5570,152,5,11,http://localhost:8080/api/events,178,0,0
+1772923876174,170,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-52,text,true,,5570,152,6,11,http://localhost:8080/api/events,170,0,0
+1772923876181,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-42,text,true,,5570,152,5,10,http://localhost:8080/api/events,165,0,0
+1772923876193,157,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-39,text,true,,5570,152,5,10,http://localhost:8080/api/events,157,0,0
+1772923876228,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-57,text,true,,2492,152,6,10,http://localhost:8080/api/events,167,0,0
+1772923876237,175,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-54,text,true,,5570,152,6,10,http://localhost:8080/api/events,175,0,0
+1772923876271,147,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-53,text,true,,2492,152,6,11,http://localhost:8080/api/events,147,0,0
+1772923876269,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-56,text,true,,2492,152,5,10,http://localhost:8080/api/events,155,0,0
+1772923876263,166,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-55,text,true,,2492,152,5,10,http://localhost:8080/api/events,166,0,0
+1772923876263,184,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-40,text,true,,5570,152,5,10,http://localhost:8080/api/events,184,0,0
+1772923876215,239,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-43,text,true,,5570,152,4,9,http://localhost:8080/api/events,239,0,0
+1772923876339,177,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-41,text,true,,5570,152,4,9,http://localhost:8080/api/events,177,0,0
+1772923876346,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-42,text,true,,5570,152,4,9,http://localhost:8080/api/events,180,0,0
+1772923876379,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-58,text,true,,5570,152,6,10,http://localhost:8080/api/events,183,0,0
+1772923876429,146,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-55,text,true,,2492,152,6,10,http://localhost:8080/api/events,146,0,0
+1772923876395,184,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-57,text,true,,5570,152,6,10,http://localhost:8080/api/events,184,0,0
+1772923876424,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-56,text,true,,2492,152,6,10,http://localhost:8080/api/events,158,0,0
+1772923876413,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-54,text,true,,5570,152,6,10,http://localhost:8080/api/events,169,0,0
+1772923876418,169,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-44,text,true,,5570,152,4,9,http://localhost:8080/api/events,169,0,0
+1772923876454,146,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-43,text,true,,2492,152,4,9,http://localhost:8080/api/events,146,0,0
+1772923876517,151,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-41,text,true,,2492,152,5,10,http://localhost:8080/api/events,151,0,0
+1772923876526,155,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-42,text,true,,2492,152,4,10,http://localhost:8080/api/events,155,0,0
+1772923876529,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-59,text,true,,5570,152,6,10,http://localhost:8080/api/events,183,0,1
+1772923876579,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-57,text,true,,5570,152,6,10,http://localhost:8080/api/events,151,0,0
+1772923876576,172,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-55,text,true,,5570,152,6,10,http://localhost:8080/api/events,172,0,0
+1772923876582,166,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-56,text,true,,5570,152,6,10,http://localhost:8080/api/events,166,0,0
+1772923876562,191,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-58,text,true,,5570,152,5,9,http://localhost:8080/api/events,191,0,0
+1772923876588,174,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-44,text,true,,5570,152,4,9,http://localhost:8080/api/events,174,0,0
+1772923876600,175,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-43,text,true,,5570,152,4,9,http://localhost:8080/api/events,175,0,0
+1772923876619,161,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-45,text,true,,2492,152,4,9,http://localhost:8080/api/events,161,0,1
+1772923876681,142,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-42,text,true,,2492,152,5,11,http://localhost:8080/api/events,142,0,0
+1772923876712,142,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-59,text,true,,2492,152,6,10,http://localhost:8080/api/events,142,0,0
+1772923876678,180,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-60,text,true,,5570,152,6,10,http://localhost:8080/api/events,180,0,1
+1772923876730,136,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-57,text,true,,2492,152,6,10,http://localhost:8080/api/events,136,0,0
+1772923876749,138,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-56,text,true,,2492,152,6,10,http://localhost:8080/api/events,138,0,0
+1772923876762,159,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-44,text,true,,2492,152,4,9,http://localhost:8080/api/events,159,0,0
+1772923876753,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-58,text,true,,5570,152,5,9,http://localhost:8080/api/events,171,0,0
+1772923876775,161,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-43,text,true,,5570,152,4,9,http://localhost:8080/api/events,161,0,0
+1772923876780,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-45,text,true,,5570,152,4,9,http://localhost:8080/api/events,165,0,0
+1772923876820,169,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-46,text,true,,5570,152,4,10,http://localhost:8080/api/events,169,0,1
+1772923876824,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-61,text,true,,5570,152,6,10,http://localhost:8080/api/events,183,0,0
+1772923876859,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-60,text,true,,2492,152,6,11,http://localhost:8080/api/events,157,0,0
+1772923876866,165,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-57,text,true,,2492,152,6,11,http://localhost:8080/api/events,165,0,0
+1772923876855,178,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-59,text,true,,5570,152,5,10,http://localhost:8080/api/events,178,0,0
+1772923876924,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-58,text,true,,2492,152,5,10,http://localhost:8080/api/events,151,0,0
+1772923876937,145,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-43,text,true,,2492,152,5,10,http://localhost:8080/api/events,145,0,0
+1772923876921,165,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-44,text,true,,5570,152,4,9,http://localhost:8080/api/events,165,0,0
+1772923876945,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-45,text,true,,5570,152,4,10,http://localhost:8080/api/events,180,0,0
+1772923876989,154,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-46,text,true,,5570,152,4,10,http://localhost:8080/api/events,154,0,0
+1772923876976,177,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-62,text,true,,5570,152,6,10,http://localhost:8080/api/events,177,0,0
+1772923877016,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-60,text,true,,5570,152,6,10,http://localhost:8080/api/events,158,0,0
+1772923877007,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-61,text,true,,5570,152,6,10,http://localhost:8080/api/events,168,0,0
+1772923877034,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-59,text,true,,2492,152,6,10,http://localhost:8080/api/events,169,0,0
+1772923877015,188,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-47,text,true,,5570,152,4,10,http://localhost:8080/api/events,188,0,1
+1772923877075,156,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-58,text,true,,2492,152,6,11,http://localhost:8080/api/events,156,0,0
+1772923877086,151,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-44,text,true,,2492,152,5,10,http://localhost:8080/api/events,151,0,0
+1772923877125,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-45,text,true,,5570,152,4,10,http://localhost:8080/api/events,180,0,0
+1772923877125,188,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-63,text,true,,5570,152,6,10,http://localhost:8080/api/events,188,0,1
+1772923877143,187,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-46,text,true,,5570,152,4,10,http://localhost:8080/api/events,187,0,0
+1772923877175,166,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-61,text,true,,2492,152,6,10,http://localhost:8080/api/events,166,0,0
+1772923877174,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-60,text,true,,5570,152,6,10,http://localhost:8080/api/events,167,0,0
+1772923877153,191,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-62,text,true,,5570,152,6,10,http://localhost:8080/api/events,191,0,0
+1772923877203,157,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-59,text,true,,2492,152,6,10,http://localhost:8080/api/events,157,0,0
+1772923877203,172,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-47,text,true,,5570,152,4,9,http://localhost:8080/api/events,172,0,0
+1772923877216,170,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-48,text,true,,2492,152,4,9,http://localhost:8080/api/events,170,0,1
+1772923877277,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-64,text,true,,2492,152,6,11,http://localhost:8080/api/events,159,0,0
+1772923877305,149,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-45,text,true,,2492,152,5,11,http://localhost:8080/api/events,149,0,0
+1772923877313,163,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-63,text,true,,5570,152,6,10,http://localhost:8080/api/events,163,0,0
+1772923877341,150,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-60,text,true,,2492,152,6,10,http://localhost:8080/api/events,150,0,0
+1772923877345,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-62,text,true,,5570,152,5,9,http://localhost:8080/api/events,154,0,0
+1772923877330,173,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-46,text,true,,5570,152,4,9,http://localhost:8080/api/events,173,0,0
+1772923877341,199,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-61,text,true,,5570,152,5,9,http://localhost:8080/api/events,199,0,0
+1772923877386,157,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-48,text,true,,2492,152,4,9,http://localhost:8080/api/events,157,0,0
+1772923877375,182,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-47,text,true,,5570,152,4,9,http://localhost:8080/api/events,182,0,0
+1772923877419,158,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-49,text,true,,2492,152,4,10,http://localhost:8080/api/events,158,0,1
+1772923877436,167,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-64,text,true,,2492,152,6,10,http://localhost:8080/api/events,167,0,0
+1772923877430,200,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-65,text,true,,5570,152,6,11,http://localhost:8080/api/events,200,0,1
+1772923877500,145,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-62,text,true,,2492,152,6,11,http://localhost:8080/api/events,145,0,0
+1772923877477,184,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-63,text,true,,5570,152,6,11,http://localhost:8080/api/events,184,0,0
+1772923877503,188,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-46,text,true,,5570,152,5,11,http://localhost:8080/api/events,188,0,0
+1772923877578,147,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-49,text,true,,2492,152,4,10,http://localhost:8080/api/events,147,0,0
+1772923877543,187,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-48,text,true,,5570,152,4,11,http://localhost:8080/api/events,187,0,0
+1772923877557,183,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-47,text,true,,5570,152,4,11,http://localhost:8080/api/events,183,0,0
+1772923877541,202,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-61,text,true,,5570,152,7,11,http://localhost:8080/api/events,202,0,0
+1772923877575,184,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-66,text,true,,5570,152,6,10,http://localhost:8080/api/events,184,0,0
+1772923877603,173,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-64,text,true,,5570,152,6,10,http://localhost:8080/api/events,173,0,0
+1772923877630,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-65,text,true,,2492,152,6,10,http://localhost:8080/api/events,159,0,0
+1772923877614,175,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-50,text,true,,5570,152,4,10,http://localhost:8080/api/events,175,0,1
+1772923877646,163,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-62,text,true,,2492,152,6,10,http://localhost:8080/api/events,163,0,0
+1772923877661,181,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-63,text,true,,5570,152,5,9,http://localhost:8080/api/events,181,0,0
+1772923877730,179,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-48,text,true,,2492,152,4,10,http://localhost:8080/api/events,179,0,0
+1772923877725,219,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-49,text,true,,5570,152,4,10,http://localhost:8080/api/events,219,0,0
+1772923877728,223,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-67,text,true,,5570,152,6,10,http://localhost:8080/api/events,223,0,1
+1772923877740,211,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-47,text,true,,5570,152,4,10,http://localhost:8080/api/events,211,0,0
+1772923877759,192,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-66,text,true,,5570,152,6,9,http://localhost:8080/api/events,192,0,0
+1772923877776,208,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-64,text,true,,2492,152,6,9,http://localhost:8080/api/events,208,0,0
+1772923877790,201,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-50,text,true,,2492,152,3,9,http://localhost:8080/api/events,201,0,0
+1772923877790,202,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-65,text,true,,5570,152,6,9,http://localhost:8080/api/events,202,0,0
+1772923877843,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-63,text,true,,2492,152,6,9,http://localhost:8080/api/events,158,0,0
+1772923877877,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-68,text,true,,2492,152,6,9,http://localhost:8080/api/events,168,0,0
+1772923877908,157,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-48,text,true,,2492,152,3,9,http://localhost:8080/api/events,157,0,0
+1772923877943,174,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-49,text,true,,5570,152,2,8,http://localhost:8080/api/events,174,0,0
+1772923877950,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-66,text,true,,5570,152,6,8,http://localhost:8080/api/events,182,0,0
+1772923877950,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-67,text,true,,5570,152,6,8,http://localhost:8080/api/events,182,0,0
+1772923877983,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-64,text,true,,2492,152,6,8,http://localhost:8080/api/events,169,0,0
+1772923877991,171,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-50,text,true,,5570,152,2,7,http://localhost:8080/api/events,171,0,0
+1772923877992,190,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-65,text,true,,5570,152,6,8,http://localhost:8080/api/events,190,0,0
+1772923878028,174,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-69,text,true,,5570,152,6,8,http://localhost:8080/api/events,174,0,0
+1772923878046,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-68,text,true,,2492,152,6,8,http://localhost:8080/api/events,158,0,0
+1772923878133,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-67,text,true,,2492,152,6,8,http://localhost:8080/api/events,161,0,0
+1772923878117,180,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-49,text,true,,5570,152,2,8,http://localhost:8080/api/events,180,0,0
+1772923878133,182,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-66,text,true,,5570,152,6,7,http://localhost:8080/api/events,182,0,0
+1772923878162,162,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-50,text,true,,5570,152,1,7,http://localhost:8080/api/events,162,0,0
+1772923878176,178,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-70,text,true,,5570,152,7,8,http://localhost:8080/api/events,178,0,0
+1772923878204,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-68,text,true,,2492,152,7,8,http://localhost:8080/api/events,154,0,0
+1772923878182,178,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-65,text,true,,5570,152,7,8,http://localhost:8080/api/events,178,0,0
+1772923878202,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-69,text,true,,5570,152,6,7,http://localhost:8080/api/events,169,0,0
+1772923878295,178,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-67,text,true,,5570,152,6,7,http://localhost:8080/api/events,178,0,0
+1772923878324,155,GET /api/events - List All Events,200,,Medium Load - 50 Users (GET /api/events) 2-50,text,true,,2492,152,1,8,http://localhost:8080/api/events,155,0,0
+1772923878316,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-66,text,true,,5570,152,7,7,http://localhost:8080/api/events,171,0,0
+1772923878358,132,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-68,text,true,,2492,152,6,6,http://localhost:8080/api/events,132,0,0
+1772923878325,190,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-71,text,true,,5570,152,6,6,http://localhost:8080/api/events,190,0,0
+1772923878355,174,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-70,text,true,,5570,152,6,6,http://localhost:8080/api/events,174,0,0
+1772923878371,175,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-69,text,true,,5570,152,6,6,http://localhost:8080/api/events,175,0,0
+1772923878474,156,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-72,text,true,,2492,152,7,7,http://localhost:8080/api/events,156,0,1
+1772923878490,140,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-68,text,true,,2492,152,7,7,http://localhost:8080/api/events,140,0,0
+1772923878473,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-67,text,true,,5570,152,6,6,http://localhost:8080/api/events,158,0,0
+1772923878547,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-69,text,true,,2492,152,5,5,http://localhost:8080/api/events,168,0,0
+1772923878515,213,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-71,text,true,,5570,152,5,5,http://localhost:8080/api/events,213,0,0
+1772923878530,210,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-70,text,true,,5570,152,5,5,http://localhost:8080/api/events,210,0,0
+1772923878630,316,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-72,text,true,,5570,152,7,7,http://localhost:8080/api/events,316,0,0
+1772923878626,324,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-73,text,true,,5570,152,7,7,http://localhost:8080/api/events,324,0,1
+1772923878777,218,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-74,text,true,,2492,152,7,7,http://localhost:8080/api/events,218,0,0
+1772923878715,281,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-69,text,true,,5570,152,7,7,http://localhost:8080/api/events,281,0,0
+1772923878740,274,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-70,text,true,,5570,152,6,6,http://localhost:8080/api/events,274,0,0
+1772923878729,299,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-71,text,true,,5570,152,6,6,http://localhost:8080/api/events,299,0,0
+1772923878946,203,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-72,text,true,,2492,152,7,7,http://localhost:8080/api/events,203,0,0
+1772923878928,237,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-75,text,true,,5570,152,7,7,http://localhost:8080/api/events,237,0,0
+1772923878950,249,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-73,text,true,,5570,152,7,7,http://localhost:8080/api/events,249,0,0
+1772923879074,164,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-76,text,true,,5570,152,8,8,http://localhost:8080/api/events,164,0,1
+1772923878995,252,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-74,text,true,,5570,152,8,8,http://localhost:8080/api/events,252,0,0
+1772923879014,235,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-70,text,true,,5570,152,8,8,http://localhost:8080/api/events,235,0,0
+1772923879028,247,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-71,text,true,,5570,152,7,7,http://localhost:8080/api/events,247,0,0
+1772923879165,241,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-75,text,true,,5570,152,8,8,http://localhost:8080/api/events,241,0,0
+1772923879149,262,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-72,text,true,,5570,152,8,8,http://localhost:8080/api/events,262,0,0
+1772923879247,176,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-74,text,true,,5570,152,8,8,http://localhost:8080/api/events,176,0,0
+1772923879199,247,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-73,text,true,,5570,152,8,8,http://localhost:8080/api/events,247,0,0
+1772923879275,194,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-71,text,true,,2492,152,8,8,http://localhost:8080/api/events,194,0,0
+1772923879223,247,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-77,text,true,,5570,152,7,7,http://localhost:8080/api/events,247,0,1
+1772923879238,252,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-76,text,true,,5570,152,7,7,http://localhost:8080/api/events,252,0,0
+1772923879406,191,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-75,text,true,,5570,152,8,8,http://localhost:8080/api/events,191,0,0
+1772923879378,239,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-78,text,true,,5570,152,8,8,http://localhost:8080/api/events,239,0,1
+1772923879411,242,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-72,text,true,,5570,152,8,8,http://localhost:8080/api/events,242,0,0
+1772923879470,210,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-77,text,true,,2492,152,8,8,http://localhost:8080/api/events,210,0,0
+1772923879423,260,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-74,text,true,,5570,152,8,8,http://localhost:8080/api/events,260,0,0
+1772923879446,242,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-73,text,true,,5570,152,8,8,http://localhost:8080/api/events,242,0,0
+1772923879525,200,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-79,text,true,,2492,152,8,8,http://localhost:8080/api/events,200,0,1
+1772923879490,253,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-76,text,true,,5570,152,8,8,http://localhost:8080/api/events,253,0,0
+1772923879597,235,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-75,text,true,,5570,152,9,9,http://localhost:8080/api/events,235,0,0
+1772923879617,253,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-78,text,true,,5570,152,9,9,http://localhost:8080/api/events,253,0,0
+1772923879683,241,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-74,text,true,,5570,152,9,9,http://localhost:8080/api/events,241,0,0
+1772923879689,243,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-73,text,true,,5570,152,8,8,http://localhost:8080/api/events,242,0,0
+1772923879677,255,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-80,text,true,,5570,152,8,8,http://localhost:8080/api/events,255,0,1
+1772923879681,255,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-77,text,true,,5570,152,7,7,http://localhost:8080/api/events,255,0,0
+1772923879725,247,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-79,text,true,,5570,152,7,7,http://localhost:8080/api/events,247,0,0
+1772923879743,245,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-76,text,true,,5570,152,8,8,http://localhost:8080/api/events,245,0,0
+1772923879833,229,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-75,text,true,,2492,152,8,8,http://localhost:8080/api/events,228,0,0
+1772923879830,246,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-81,text,true,,5570,152,7,7,http://localhost:8080/api/events,246,0,0
+1772923879932,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-80,text,true,,5570,152,7,7,http://localhost:8080/api/events,169,0,0
+1772923879871,250,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-78,text,true,,5570,152,7,7,http://localhost:8080/api/events,249,0,0
+1772923879972,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-79,text,true,,5570,152,8,8,http://localhost:8080/api/events,161,0,0
+1772923879936,202,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-77,text,true,,2492,152,8,8,http://localhost:8080/api/events,202,0,0
+1772923879974,193,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-82,text,true,,5570,152,8,8,http://localhost:8080/api/events,193,0,1
+1772923879988,252,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-76,text,true,,5570,152,8,8,http://localhost:8080/api/events,252,0,0
+1772923880076,254,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-81,text,true,,5570,152,8,8,http://localhost:8080/api/events,254,0,0
+1772923880138,196,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-77,text,true,,2492,152,8,8,http://localhost:8080/api/events,196,0,0
+1772923880168,177,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-82,text,true,,5570,152,7,7,http://localhost:8080/api/events,177,0,0
+1772923880101,259,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-80,text,true,,5570,152,7,7,http://localhost:8080/api/events,259,0,0
+1772923880125,242,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-83,text,true,,5570,152,7,7,http://localhost:8080/api/events,242,0,1
+1772923880121,248,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-78,text,true,,5570,152,7,7,http://localhost:8080/api/events,248,0,0
+1772923880133,250,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-79,text,true,,5570,152,7,7,http://localhost:8080/api/events,250,0,0
+1772923880278,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-84,text,true,,2492,152,8,8,http://localhost:8080/api/events,159,0,1
+1772923880331,184,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-81,text,true,,5570,152,8,8,http://localhost:8080/api/events,184,0,0
+1772923880369,154,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-78,text,true,,5570,152,8,8,http://localhost:8080/api/events,154,0,0
+1772923880345,180,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-82,text,true,,5570,152,7,7,http://localhost:8080/api/events,180,0,0
+1772923880367,189,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-83,text,true,,5570,152,7,7,http://localhost:8080/api/events,189,0,0
+1772923880361,246,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-80,text,true,,5570,152,8,8,http://localhost:8080/api/events,246,0,0
+1772923880428,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-85,text,true,,5570,152,8,8,http://localhost:8080/api/events,195,0,1
+1772923880384,239,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-79,text,true,,5570,152,8,8,http://localhost:8080/api/events,239,0,0
+1772923880525,139,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-82,text,true,,2492,152,7,7,http://localhost:8080/api/events,139,0,0
+1772923880515,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-81,text,true,,2492,152,7,7,http://localhost:8080/api/events,151,0,0
+1772923880437,256,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-84,text,true,,5570,152,7,7,http://localhost:8080/api/events,256,0,0
+1772923880573,173,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-86,text,true,,5570,152,8,8,http://localhost:8080/api/events,173,0,0
+1772923880556,260,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-83,text,true,,5570,152,8,8,http://localhost:8080/api/events,260,0,0
+1772923880664,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-82,text,true,,2492,152,8,8,http://localhost:8080/api/events,161,0,0
+1772923880666,176,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-81,text,true,,5570,152,7,7,http://localhost:8080/api/events,176,0,0
+1772923880607,246,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-80,text,true,,5570,152,6,6,http://localhost:8080/api/events,246,0,0
+1772923880623,251,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-85,text,true,,5570,152,5,5,http://localhost:8080/api/events,251,0,0
+1772923880694,190,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-84,text,true,,5570,152,6,6,http://localhost:8080/api/events,190,0,0
+1772923880728,209,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-87,text,true,,5570,152,6,6,http://localhost:8080/api/events,209,0,1
+1772923880747,226,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-86,text,true,,2492,152,6,6,http://localhost:8080/api/events,226,0,0
+1772923880876,160,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-88,text,true,,5570,152,7,7,http://localhost:8080/api/events,160,0,1
+1772923880885,164,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-84,text,true,,5570,152,7,7,http://localhost:8080/api/events,164,0,0
+1772923880874,180,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-85,text,true,,5570,152,7,7,http://localhost:8080/api/events,180,0,0
+1772923880816,249,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-83,text,true,,5570,152,7,7,http://localhost:8080/api/events,249,0,0
+1772923880937,168,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-87,text,true,,5570,152,7,7,http://localhost:8080/api/events,168,0,0
+1772923880974,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-86,text,true,,2492,152,7,7,http://localhost:8080/api/events,152,0,0
+1772923881066,142,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-83,text,true,,2492,152,8,8,http://localhost:8080/api/events,142,0,0
+1772923881049,183,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-84,text,true,,5570,152,7,7,http://localhost:8080/api/events,183,0,0
+1772923881106,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-87,text,true,,2492,152,6,6,http://localhost:8080/api/events,151,0,0
+1772923881037,229,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-88,text,true,,5570,152,6,6,http://localhost:8080/api/events,229,0,0
+1772923881028,246,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-89,text,true,,5570,152,6,6,http://localhost:8080/api/events,246,0,1
+1772923881127,149,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-86,text,true,,2492,152,6,6,http://localhost:8080/api/events,149,0,0
+1772923881054,234,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-85,text,true,,5570,152,6,6,http://localhost:8080/api/events,234,0,0
+1772923881177,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-90,text,true,,5570,152,7,7,http://localhost:8080/api/events,171,0,1
+1772923881274,185,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-89,text,true,,5570,152,7,7,http://localhost:8080/api/events,185,0,0
+1772923881257,210,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-87,text,true,,2492,152,7,7,http://localhost:8080/api/events,210,0,0
+1772923881288,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-85,text,true,,2492,152,8,8,http://localhost:8080/api/events,195,0,0
+1772923881276,227,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-86,text,true,,5570,152,7,7,http://localhost:8080/api/events,227,0,0
+1772923881266,240,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-88,text,true,,5570,152,6,6,http://localhost:8080/api/events,240,0,0
+1772923881327,238,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-91,text,true,,5570,152,6,6,http://localhost:8080/api/events,238,0,0
+1772923881348,238,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-90,text,true,,5570,152,6,6,http://localhost:8080/api/events,238,0,0
+1772923881468,172,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-87,text,true,,5570,152,7,7,http://localhost:8080/api/events,172,0,0
+1772923881478,227,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-92,text,true,,5570,152,6,6,http://localhost:8080/api/events,227,0,1
+1772923881459,247,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-89,text,true,,5570,152,6,6,http://localhost:8080/api/events,247,0,0
+1772923881507,253,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-88,text,true,,5570,152,6,6,http://localhost:8080/api/events,253,0,0
+1772923881628,161,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-93,text,true,,5570,152,7,7,http://localhost:8080/api/events,161,0,0
+1772923881565,243,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-91,text,true,,5570,152,7,7,http://localhost:8080/api/events,243,0,0
+1772923881586,243,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-90,text,true,,5570,152,7,7,http://localhost:8080/api/events,243,0,0
+1772923881705,162,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-92,text,true,,5570,152,7,7,http://localhost:8080/api/events,162,0,0
+1772923881761,177,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-88,text,true,,5570,152,8,8,http://localhost:8080/api/events,177,0,0
+1772923881778,174,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-94,text,true,,5570,152,7,7,http://localhost:8080/api/events,174,0,0
+1772923881706,262,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-89,text,true,,5570,152,7,7,http://localhost:8080/api/events,262,0,0
+1772923881830,203,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-90,text,true,,2492,152,7,7,http://localhost:8080/api/events,203,0,0
+1772923881790,247,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-93,text,true,,5570,152,7,7,http://localhost:8080/api/events,247,0,0
+1772923881808,256,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-91,text,true,,5570,152,7,7,http://localhost:8080/api/events,256,0,0
+1772923881925,158,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-95,text,true,,2492,152,8,8,http://localhost:8080/api/events,158,0,0
+1772923881867,238,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-92,text,true,,5570,152,8,8,http://localhost:8080/api/events,238,0,0
+1772923881952,230,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-94,text,true,,5570,152,8,8,http://localhost:8080/api/events,229,0,0
+1772923881969,231,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-89,text,true,,5570,152,8,8,http://localhost:8080/api/events,231,0,0
+1772923882037,192,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-93,text,true,,5570,152,8,8,http://localhost:8080/api/events,192,0,0
+1772923882106,138,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-92,text,true,,2492,152,8,8,http://localhost:8080/api/events,138,0,0
+1772923882034,212,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-90,text,true,,2492,152,8,8,http://localhost:8080/api/events,212,0,0
+1772923882083,171,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-95,text,true,,5570,152,7,7,http://localhost:8080/api/events,171,0,0
+1772923882078,206,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-96,text,true,,2492,152,7,7,http://localhost:8080/api/events,206,0,1
+1772923882064,245,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-91,text,true,,5570,152,7,7,http://localhost:8080/api/events,245,0,0
+1772923882182,155,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-94,text,true,,2492,152,7,7,http://localhost:8080/api/events,155,0,0
+1772923882228,180,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-97,text,true,,5570,152,8,8,http://localhost:8080/api/events,180,0,0
+1772923882284,159,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-96,text,true,,5570,152,8,8,http://localhost:8080/api/events,159,0,0
+1772923882254,193,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-95,text,true,,5570,152,8,8,http://localhost:8080/api/events,193,0,0
+1772923882229,248,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-93,text,true,,5570,152,8,8,http://localhost:8080/api/events,248,0,0
+1772923882244,236,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-92,text,true,,5570,152,8,8,http://localhost:8080/api/events,236,0,0
+1772923882310,246,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-91,text,true,,5570,152,8,8,http://localhost:8080/api/events,246,0,0
+1772923882337,222,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-94,text,true,,5570,152,7,7,http://localhost:8080/api/events,222,0,0
+1772923882447,151,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-95,text,true,,2492,152,7,7,http://localhost:8080/api/events,151,0,0
+1772923882408,207,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-97,text,true,,2492,152,7,7,http://localhost:8080/api/events,207,0,0
+1772923882378,237,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-98,text,true,,5570,152,7,7,http://localhost:8080/api/events,237,0,1
+1772923882443,233,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-96,text,true,,5570,152,8,8,http://localhost:8080/api/events,233,0,0
+1772923882477,207,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-93,text,true,,2492,152,8,8,http://localhost:8080/api/events,207,0,0
+1772923882528,166,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-99,text,true,,5570,152,7,7,http://localhost:8080/api/events,166,0,1
+1772923882599,152,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-95,text,true,,2492,152,7,7,http://localhost:8080/api/events,152,0,0
+1772923882615,172,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-97,text,true,,5570,152,6,6,http://localhost:8080/api/events,172,0,0
+1772923882615,172,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-98,text,true,,5570,152,6,6,http://localhost:8080/api/events,172,0,0
+1772923882559,244,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-94,text,true,,5570,152,6,6,http://localhost:8080/api/events,244,0,0
+1772923882675,175,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-100,text,true,,5570,152,5,5,http://localhost:8080/api/events,175,0,1
+1772923882676,192,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-96,text,true,,5570,152,5,5,http://localhost:8080/api/events,192,0,0
+1772923882695,206,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-99,text,true,,5570,152,5,5,http://localhost:8080/api/events,206,0,0
+1772923882869,169,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-96,text,true,,5570,152,5,5,http://localhost:8080/api/events,169,0,0
+1772923882787,258,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-98,text,true,,5570,152,4,4,http://localhost:8080/api/events,258,0,0
+1772923882787,259,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-97,text,true,,5570,152,4,4,http://localhost:8080/api/events,259,0,0
+1772923882901,177,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-99,text,true,,5570,152,4,4,http://localhost:8080/api/events,177,0,0
+1772923882851,244,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-100,text,true,,5570,152,4,4,http://localhost:8080/api/events,244,0,0
+1772923883046,214,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-98,text,true,,5570,152,4,4,http://localhost:8080/api/events,214,0,0
+1772923883079,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-99,text,true,,5570,152,4,4,http://localhost:8080/api/events,195,0,0
+1772923883095,195,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-100,text,true,,5570,152,4,4,http://localhost:8080/api/events,195,0,0
+1772923883046,252,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-97,text,true,,5570,152,4,4,http://localhost:8080/api/events,252,0,0
+1772923883274,184,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-99,text,true,,5570,152,3,3,http://localhost:8080/api/events,184,0,0
+1772923883290,204,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-100,text,true,,5570,152,2,2,http://localhost:8080/api/events,204,0,0
+1772923883260,304,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-98,text,true,,5570,152,2,2,http://localhost:8080/api/events,304,0,0
+1772923883494,166,GET /api/events - List All Events,200,,High Load - 100 Users (GET /api/events) 3-100,text,true,,5570,152,1,1,http://localhost:8080/api/events,166,0,0

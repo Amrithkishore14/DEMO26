@@ -1,0 +1,50 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 950,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 201.71263157894762,
+    "medianResTime" : 182.0,
+    "minResTime" : 132.0,
+    "maxResTime" : 917.0,
+    "pct1ResTime" : 256.0,
+    "pct2ResTime" : 294.89999999999986,
+    "pct3ResTime" : 562.96,
+    "throughput" : 60.18753167764825,
+    "receivedKBytesPerSec" : 231.9066182526609,
+    "sentKBytesPerSec" : 9.101136831601622
+  },
+  "GET /api/events/search?type=SPORT" : {
+    "transaction" : "GET /api/events/search?type=SPORT",
+    "sampleCount" : 150,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 216.3333333333333,
+    "medianResTime" : 199.0,
+    "minResTime" : 142.0,
+    "maxResTime" : 778.0,
+    "pct1ResTime" : 286.40000000000003,
+    "pct2ResTime" : 398.0999999999998,
+    "pct3ResTime" : 658.1500000000021,
+    "throughput" : 26.57689581856839,
+    "receivedKBytesPerSec" : 63.944426603472714,
+    "sentKBytesPerSec" : 4.412179969879518
+  },
+  "GET /api/events - List All Events" : {
+    "transaction" : "GET /api/events - List All Events",
+    "sampleCount" : 800,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 198.97125000000023,
+    "medianResTime" : 181.0,
+    "minResTime" : 132.0,
+    "maxResTime" : 917.0,
+    "pct1ResTime" : 253.89999999999998,
+    "pct2ResTime" : 280.94999999999993,
+    "pct3ResTime" : 564.96,
+    "throughput" : 50.68423720223011,
+    "receivedKBytesPerSec" : 209.04154325582869,
+    "sentKBytesPerSec" : 7.5234414597060315
+  }
+}

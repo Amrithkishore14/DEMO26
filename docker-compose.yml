@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:6.0
+    container_name: meetup_mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+      # Named volume ensures event, student, booking, and rating data
+      # persists across docker-compose down/up cycles
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  app:
+    build: .
+    container_name: meetup_app
+    ports:
+      - "8080:8080"
+    depends_on:
+      mongodb:
+        condition: service_healthy
+        # App waits for MongoDB health check before starting, preventing
+        # connection refused errors on cold start in CI/CD pipelines
+    environment:
+      # Secrets are injected via environment variables — set these before running docker-compose up
+      # Copy application.properties.example and fill in your own values
+      - MONGODB_URI=${MONGODB_URI}
+      - TICKETMASTER_API_KEY=${TICKETMASTER_API_KEY}
+      - WEATHER_API_KEY=${WEATHER_API_KEY}
+volumes:
+  mongodb_data:
+    # Named volume for MongoDB data persistence across container restarts
